@@ -1,0 +1,375 @@
+---
+title: "dataRecode | Enterprise AI, language models and data analytics"
+pagetitle: "dataRecode | Enterprise AI, language models and data analytics"
+description: "dataRecode, LLC builds enterprise AI and language models, private and in-house or in the cloud, with data analytics, visualisation and R. Since 2016."
+canonical: "https://datarecode.com/"
+ogtype: website
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+<!--
+  index.Rmd: the landing page (product pages: clearpath.Rmd, pathfinder.Rmd; Insights articles: insights-*.Rmd, written by tools/build_v9.py in iteration 09; outbound social-platform links to articles removed by tools/build_v10.py in iteration 10).
+  Each section is a raw HTML block (```{=html}), so pandoc passes it through untouched.
+  Styling lives in css/site.css; the hero animation in js/hero.js; the rest of the
+  page behaviour in js/site.js. The page shell is _layout.html (set in _site.yml).
+-->
+
+<!-- ===== Hero and navigation ===== -->
+
+```{=html}
+<div class="topbar" id="topbar">
+ <div class="wrap tb">
+  <a class="tbrand" href="#top" aria-label="dataRecode home"><img src="assets/mark_nav_navy.svg" alt="">dataRecode<sup>™</sup></a>
+  <nav class="tlinks" aria-label="Main"><a href="#services">Services</a><a href="#products">Products</a><a href="#insights">Insights</a><a href="#gallery">Gallery</a><a href="#oss">Open source</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <div class="tright"><a class="tcta" href="mailto:info@datarecode.com?subject=Demo%20request">Request a demo</a><a class="tmenu" href="#site-footer" aria-controls="tpanel" aria-expanded="false"><i aria-hidden="true"></i>Menu</a></div>
+ </div>
+ <div class="tpanel" id="tpanel"><div class="wrap"><nav aria-label="Site menu"><a href="#top">Home</a><a href="#services">Services</a><a href="#products">Products</a><a href="clearpath.html">ClearPath</a><a href="pathfinder.html">PathFinder</a><a href="#usecases">Use cases</a><a href="#insights">Insights</a><a href="#gallery">Gallery</a><a href="#oss">Open source</a><a href="#process">How we work</a><a href="#about">About</a><a href="#contact">Contact</a></nav><a class="btn gold" href="mailto:info@datarecode.com?subject=Demo%20request">Request a demo</a></div></div>
+</div>
+<header class="hero3" id="top">
+ <div class="wrap hgrid">
+  <div class="htext">
+   <div class="kicker"><span>Data insights, <em>at your fingertips.</em></span></div>
+   <h1>Recode your data into <em>clear decisions.</em></h1>
+   <p class="hsub">We put AI to work on the data you already hold, turning it into clear, consistent decisions, privately and on your own systems.</p>
+   <div class="hctas"><a class="hbtn gold" href="mailto:info@datarecode.com?subject=Demo%20request">Request a demo</a><a class="hbtn line" href="#services">What we do ↓</a></div>
+   <div class="trust">Enterprise AI &amp; language models · In house or cloud · Data analytics</div>
+  </div>
+  <div class="stage" aria-live="polite">
+   <svg id="curves" viewBox="0 0 640 300" aria-hidden="true"></svg>
+   <div class="card3" id="card"><div class="t lab" id="lab"></div><div class="t hl" id="hl"></div><div class="t sb" id="sb"></div></div>
+   <div class="dots" id="dots"></div>
+  </div>
+ </div>
+ <div class="wrap strip">
+  <div class="chips3">
+   <a class="key" href="#services">Enterprise AI &amp; language models</a><a href="#services">Private, in-house AI</a><a href="#services">Cloud AI</a><a href="#services">Multilingual AI</a><a href="#services">Retrieval over your data</a><a href="#services">Decision intelligence</a><a href="#services">Data engineering</a><a href="#services">Open-source R</a>
+  </div>
+  <a class="scroll" href="#services"><span class="m"></span>Scroll</a>
+ </div>
+</header>
+<main>
+```
+
+<!-- ===== 01 SERVICES ===== -->
+
+```{=html}
+<!-- 01 SERVICES -->
+<section class="sec" id="services">
+ <svg class="cdiv top" data-curves="divider" data-tone="paper" viewBox="0 0 1440 64" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+ <div class="wrap">
+ <div class="shead rv"><div><div class="lbl"><svg data-curves="mini" viewBox="0 0 34 16" aria-hidden="true"></svg>01 / <b>Services</b></div><h2>From clean data to <em>working AI.</em></h2></div>
+  <p>Seven capabilities, used alone or together. Enterprise AI and language models lead; analytics and data engineering are the foundation underneath.</p></div>
+ <div class="svcgrid" id="svcgrid">
+  <article class="sv key rv"><div class="kbody">
+   <div class="n">01<i>Key service</i></div>
+   <h3>Enterprise AI &amp; language models</h3>
+   <div class="out">Put language models to work across your business, in house or in the cloud.</div>
+   <p>We set up language models and connect them to your workflows, in the setting that fits your data, with a person making the final call.</p>
+   <svg class="kart2" data-curves="art" data-tone="navy" viewBox="0 0 340 90" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg>
+   <div class="modes"><div><b>Private, in-house AI</b><span>Language models set up on your own systems, for records and archives that must stay in house.</span></div><div><b>Cloud AI</b><span>Cloud AI platforms connected to your workflows, chosen for your data and security needs.</span></div></div>
+   <div class="ex">See it: <a href="clearpath.html">ClearPath</a> keeps credit data in house · <a href="insights-llm-disagreement.html">why model disagreement helps</a></div>
+  </div></article>
+  <article class="sv rv" style="--d:.05s"><div class="n">02<i>AI</i></div><h3>Multilingual &amp; domain AI workflows</h3><div class="out">AI that speaks your users' language and fits your domain.</div><p>Machine translation and localisation, including low-resource languages, on open translation models, built into workflows shaped around your own rules.</p><div class="ex">See it: <a href="pathfinder.html">PathFinder</a>'s AI Advisor answers in up to 200 languages</div></article>
+  <article class="sv rv" style="--d:.1s"><div class="n">03<i>AI</i></div><h3>Retrieval over your own data</h3><div class="out">Get answers from your own knowledge.</div><p>Your documents and data catalogues, tagged and summarised so AI finds the right context before it answers.</p><div class="ex">See it: <a href="insights-curated-context.html">curated context for AI</a></div></article>
+  <article class="sv rv" style="--d:.05s"><div class="n">04<i>Analytics</i></div><h3>Decision intelligence &amp; interactive analytics</h3><div class="out">Turn questions into evidence, and evidence into decisions.</div><p>Exploratory analysis, statistical and predictive modelling, and interactive dashboards that let teams explore the data and act.</p><div class="ex">See it: <a href="clearpath.html">ClearPath</a> · <a href="#usecases">use cases</a></div></article>
+  <article class="sv rv" style="--d:.1s"><div class="n">05<i>Analytics</i></div><h3>Visualization &amp; automated reporting</h3><div class="out">Show findings people can act on.</div><p>Charts, maps and automated, parametrised reports, tailored to each audience.</p><div class="ex">See it: <a href="#gallery">gallery</a> · <a href="https://x.com/i/status/1973676689394983079">reports for every audience</a></div></article>
+  <article class="sv wide rv"><div class="n">06<i>Data</i></div><h3>Data architecture &amp; engineering</h3><div class="out">Make your data reliable before AI uses it.</div><p>Pipelines, catalogues and automated quality checks, so data from every source arrives clean, documented and AI-ready.</p><div class="ex">See it: <a href="https://github.com/abiyug/typecleanR">typecleanR</a> · <a href="insights-metadata-matters.html">benchmarking archive audits</a></div></article>
+  <article class="sv wide rv" style="--d:.05s"><div class="n">07<i>Build</i></div><h3>Custom analytics apps &amp; open-source R</h3><div class="out">Tools built around the way you work.</div><p>Tailored analytics software, Shiny apps and process automation, plus focused R packages we share openly.</p><div class="ex">See it: <a href="#oss">our R packages</a></div></article>
+ </div>
+ <div class="swipe" aria-hidden="true"><span id="swn">01 / 07</span><span class="bar"><i id="swbar"></i></span><span>Swipe →</span></div>
+ <div class="svfoot rv"><span></span><a class="btn" href="#contact">Discuss a project →</a></div>
+</div></section>
+```
+
+<!-- ===== 02 PRODUCTS (navy band) ===== -->
+
+```{=html}
+<!-- 02 PRODUCTS (navy band) -->
+<section class="sec navy" id="products"><div class="wrap">
+ <div class="shead rv"><div><div class="lbl"><svg data-curves="mini" data-tone="navy" viewBox="0 0 34 16" aria-hidden="true"></svg>02 / <b>Products</b></div><h2>AI products, <em>ready to run.</em></h2></div>
+  <p>Built from our analytics practice. Each starts from your data and keeps people in control.</p></div>
+ <div class="prod">
+  <div class="ptext rv">
+   <div class="plogo"><img src="assets/img/pathfinder_logo.png" alt="PathFinder logo" width="243" height="250"></div><div class="pname">PathFinder | by dataRecode</div>
+   <h3>A clear, personal path to cloud certification, for students and the partners who guide them.</h3>
+   <ul class="pts"><li>A week-by-week path through a huge catalogue</li><li>An AI Advisor in plain language, localized into up to 200 languages</li><li>An admin view for partners, from an LMS export</li></ul>
+   <p class="desc" id="pfdesc">PathFinder turns a huge catalogue into a personal, week-by-week path to cloud certification, so every student knows where to start, how long it takes, and what's next. Students tick off modules and PathFinder recalculates the hours and weeks left at their pace; an AI Advisor plans their next weeks in plain language, with answers localized into up to 200 languages. Partners get an admin view: import an LMS export and see who is moving forward.</p>
+   <button class="more" data-for="pfdesc">Read more</button>
+   <div class="pcta"><a class="btn gold" href="pathfinder.html">Read the PathFinder overview →</a><a class="btn line" href="mailto:info@datarecode.com?subject=PathFinder%20demo">Request a demo</a></div>
+  </div>
+  <figure class="rv" style="--d:.15s"><div class="frame"><img src="assets/img/pathfinder-my-path.jpg" alt="PathFinder My Path view showing progress and hours by domain" loading="lazy"></div><div class="pcap">My Path · progress and hours left, recalculated as students go</div></figure>
+ </div>
+ <div class="prod rev">
+  <div class="ptext rv">
+   <div class="plogo"><img src="assets/img/clearpath_logo.png" alt="ClearPath logo" width="300" height="251"></div><div class="pname">ClearPath by dataRecode</div>
+   <h3>Earlier signals, consistent decisions, full control.</h3>
+   <ul class="pts"><li>One customisable engine for daily risk and credit work</li><li>Your own rules set the score and the reasons; a local AI writes the memo</li><li>Runs daily, data stays in house, officers keep the final decision</li></ul>
+   <p class="desc" id="cpdesc">One customisable AI engine for the risk and credit work financial institutions run every day: onboarding, limit reviews, fraud checks, collections, KYC refresh, audit packs and portfolio monitoring. Your own rules engine sets the score and the reasons, then a local AI writes a ready-to-use memo from that score. It runs daily on its own, your data stays in house, and your officers keep the final decision.</p>
+   <button class="more" data-for="cpdesc">Read more</button>
+   <div class="pcta"><a class="btn gold" href="clearpath.html">Read the ClearPath overview →</a><a class="btn line" href="mailto:info@datarecode.com?subject=ClearPath%20demo">Request a demo</a></div>
+  </div>
+  <figure class="rv" style="--d:.15s"><div class="frame"><img src="assets/img/clearpath-engine-flow.jpg" alt="ClearPath engine flow: your data, enrich, rules engine, local AI, outputs" loading="lazy"></div><div class="pcap">The engine · data → rules → local AI → outputs</div></figure>
+ </div>
+</div></section>
+```
+
+<!-- ===== 03 USE CASES ===== -->
+
+```{=html}
+<!-- 03 USE CASES -->
+<section class="sec" id="usecases">
+ <svg class="cdiv top" data-curves="divider" data-tone="paper" viewBox="0 0 1440 64" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+ <div class="wrap">
+ <div class="shead rv"><div><div class="lbl"><svg data-curves="mini" viewBox="0 0 34 16" aria-hidden="true"></svg>03 / <b>Use cases</b></div><h2>Where it <em>makes a difference.</em></h2></div>
+  <p>The same capabilities, applied to specific domains. Drawn from our products and published case studies.</p></div>
+ <div class="ucgrid">
+  <div class="uc rv"><div class="ind">Finance · credit &amp; risk</div><h3>Earlier, consistent credit decisions</h3><p>Onboarding, limit reviews, fraud checks, collections, KYC refresh and audit packs, scored by your own rules, with a ready-to-use memo for officers.</p><div class="rel"><a href="clearpath.html">ClearPath</a>·<a href="insights-credit-risk-memos.html">Where ClearPath started</a></div></div>
+  <div class="uc rv" style="--d:.08s"><div class="ind">Certification &amp; learning</div><h3>Personal paths to cloud certification</h3><p>Week-by-week plans for a training provider's students, recalculated as they progress, with an admin view built from an LMS export.</p><div class="rel"><a href="pathfinder.html">PathFinder</a></div></div>
+  <div class="uc rv" style="--d:.16s"><div class="ind">Multilingual services</div><h3>AI answers in users' own languages</h3><p>Guidance and reports localised for audiences who work in low-resource languages.</p><div class="rel"><a href="#services">Localisation</a></div></div>
+  <div class="uc rv"><div class="ind">Healthcare</div><h3>Automated wellness report cards</h3><p>Lab results turned into easy-to-read report cards for patients and physicians across five non-communicable disease programs.</p><div class="rel">Case study</div></div>
+  <div class="uc rv" style="--d:.08s"><div class="ind">Public sector · reporting</div><h3>Inspection risk and census reporting</h3><p>A food-safety inspection risk dashboard for a city health department, and census analysis across CSV, geospatial, Excel, SQL and PDF sources.</p><div class="rel">Two case studies</div></div>
+  <div class="uc rv" style="--d:.16s"><div class="ind">Knowledge &amp; data catalogues</div><h3>Ask questions of your own data</h3><p>Scattered datasets rebuilt into a tagged, summarised catalogue that AI can search in plain language.</p><div class="rel"><a href="insights-curated-context.html">Write-up</a></div></div>
+ </div>
+ <div class="hint" aria-hidden="true">6 use cases · swipe →</div>
+ <!-- Client logos and testimonial: hidden until approved client names and quotes exist (user decision, iteration 07). -->
+</div></section>
+```
+
+<!-- ===== 04 INSIGHTS ===== -->
+
+```{=html}
+<!-- 04 INSIGHTS -->
+<section class="sec alt" id="insights"><div class="wrap">
+ <div class="shead rv"><div><div class="lbl"><svg data-curves="mini" viewBox="0 0 34 16" aria-hidden="true"></svg>04 / <b>Insights</b></div><h2>Notes from <em>the lab.</em></h2></div>
+  <p>Essays on AI, data quality, analytics and R from the dataRecode lab, published in full here.</p></div>
+ <div class="igrid" id="posts">
+  <a class="icard rv" style="--d:0.00s" href="insights-messy-data.html"><div class="im"><img src="assets/insights/messy-data.svg" alt="" loading="lazy"></div><div class="ib"><div class="meta"><span>Data quality · AI</span><span>May 2026</span></div><h3>Messy Data = Hallucinating AI</h3><p>Many AI failures start with the data, not the model; strict, automated cleaning is the first guardrail.</p><span class="go">Read the article <i aria-hidden="true">→</i></span></div></a>
+  <a class="icard rv" style="--d:0.06s" href="insights-curated-context.html"><div class="im"><img src="assets/insights/curated-context.svg" alt="" loading="lazy"></div><div class="ib"><div class="meta"><span>Retrieval</span><span>Apr 2026</span></div><h3>Boosting Your LLM Signals: The Power of Curated, High Quality Context</h3><p>Well-organised, tagged context helps AI find the right information before it answers.</p><span class="go">Read the article <i aria-hidden="true">→</i></span></div></a>
+  <a class="icard rv" style="--d:0.12s" href="insights-llm-disagreement.html"><div class="im"><img src="assets/insights/llm-disagreement.svg" alt="" loading="lazy"></div><div class="ib"><div class="meta"><span>AI orchestration</span><span>Dec 2025</span></div><h3>Why Disagreement Among LLMs Is the Real Edge</h3><p>Asking several models the same question and reviewing where they differ is where insight forms.</p><span class="go">Read the article <i aria-hidden="true">→</i></span></div></a>
+  <a class="icard m rv" style="--d:0.00s" href="insights-design-concepts.html"><div class="im"><img src="assets/insights/design-concepts.svg" alt="" loading="lazy"></div><div class="ib"><div class="meta"><span>Visualization</span><span>Aug 2026</span></div><h3>Design Concepts when Working with AI</h3><p>Good visual communication blends science and art, with people and AI each doing their part.</p><span class="go">Read the article <i aria-hidden="true">→</i></span></div></a>
+  <a class="icard m rv" style="--d:0.06s" href="insights-metadata-matters.html"><div class="im"><img src="assets/insights/metadata-matters.svg" alt="" loading="lazy"></div><div class="ib"><div class="meta"><span>Open source · R</span><span>Mar 2026</span></div><h3>Metadata Matters: Benchmarking Methods for Archive File Audits</h3><p>Comparing ways to audit archive files shows why it pays to measure before choosing a method.</p><span class="go">Read the article <i aria-hidden="true">→</i></span></div></a>
+  <a class="icard m rv" style="--d:0.12s" href="insights-credit-risk-memos.html"><div class="im"><img src="assets/insights/credit-memos.svg" alt="" loading="lazy"></div><div class="ib"><div class="meta"><span>From the archive · Finance</span><span>Jun 2026</span></div><h3>LLM Powered Automated Credit Risk Memos</h3><p>Early ClearPath work: rules score the risk, then AI drafts the memo for an officer to review.</p><span class="go">Read the article <i aria-hidden="true">→</i></span></div></a>
+ </div>
+ <div class="moreposts"><button id="morebtn" aria-expanded="false">More insights</button></div>
+</div></section>
+```
+
+<!-- ===== 05 GALLERY (navy band) ===== -->
+
+```{=html}
+<!-- 05 GALLERY (navy band) -->
+<section class="sec navy" id="gallery"><div class="wrap">
+ <div class="shead rv"><div><div class="lbl"><svg data-curves="mini" data-tone="navy" viewBox="0 0 34 16" aria-hidden="true"></svg>05 / <b>Gallery</b></div><h2>Africa <em>in data.</em></h2></div>
+  <p>Charts and maps we make from public data, on energy, growth and health across the continent. Each piece links to its original post.</p></div>
+ <div class="gal">
+  <figure class="gi lead rv"><a href="https://x.com/datarecode/status/1896821211000451111"><div class="im"><img src="assets/gallery/africa-electric-generation-2021.jpg" alt="Africa's electric generation by source: small maps of Africa for each energy type beside ranked bar charts of the leading countries, on a navy background" loading="lazy"></div><figcaption><span class="gk">Energy · map + charts</span><h3>Africa's electric generation</h3><p>Every generation source, mapped country by country, with the leading producers ranked beside each map.</p><span class="go">See on X →</span></figcaption></a></figure>
+  <figure class="gi s4 rv" style="--d:.06s"><a href="https://x.com/datarecode/status/1912842205607108973"><div class="im"><img src="assets/gallery/africa-electricity-leaders-table.jpg" alt="Styled table of the leading African countries by total electricity generation, broken down by source" loading="lazy"></div><figcaption><span class="gk">Energy · table</span><h3>Who powers the continent</h3><p>The leading electricity producers, broken down by source in one styled table.</p><span class="go">See on X →</span></figcaption></a></figure>
+  <figure class="gi s4 rv" style="--d:.12s"><a href="https://x.com/datarecode/status/1935286230092075492"><div class="im"><img src="assets/gallery/pumped-storage-world-map.jpg" alt="World map in a Craster projection showing pumped-storage hydropower capacity by country, with a ranked bar chart" loading="lazy"></div><figcaption><span class="gk">Energy · world map</span><h3>Pumped storage, mapped</h3><p>Pumped-storage capacity leaders on a Craster-projection map, from public energy data.</p><span class="go">See on X →</span></figcaption></a></figure>
+  <figure class="gi s3 rv"><a href="https://x.com/datarecode/status/1930255254978691101"><div class="im"><img src="assets/gallery/pumped-storage-leaders-trend.jpg" alt="Line chart of pumped-storage capacity over time for the leading countries, with one country's line highlighted in red" loading="lazy"></div><figcaption><span class="gk">Energy · trend</span><h3>The grid's power bank</h3><p>How the leading countries built pumped-storage capacity over four decades.</p><span class="go">See on X →</span></figcaption></a></figure>
+  <figure class="gi s3 rv" style="--d:.06s"><a href="https://x.com/datarecode/status/1853376870718353700"><div class="im"><img src="assets/gallery/ssa-gdp-growth-small-multiples.jpg" alt="Small-multiple scatter plots with fitted regression lines for Sub-Saharan African countries, ranked by average GDP growth" loading="lazy"></div><figcaption><span class="gk">Economy · small multiples</span><h3>Growth, country by country</h3><p>Regression lines for every Sub-Saharan country, ranked by average growth.</p><span class="go">See on X →</span></figcaption></a></figure>
+  <figure class="gi s3 rv" style="--d:.12s"><a href="https://x.com/datarecode/status/1868997349034672132"><div class="im"><img src="assets/gallery/africa-regions-life-expectancy.jpg" alt="Bubble chart comparing population, life expectancy and median age across Africa's five regions" loading="lazy"></div><figcaption><span class="gk">Health · bubbles</span><h3>Life expectancy by region</h3><p>Population, life expectancy and median age across Africa's five regions.</p><span class="go">See on X →</span></figcaption></a></figure>
+  <figure class="gi s3 rv"><a href="https://x.com/datarecode/status/1904450757518033126"><div class="im"><img src="assets/gallery/ethiopia-kenya-gdp.jpg" alt="Final frame of an animated line chart comparing Ethiopia's and Kenya's total GDP over six decades" loading="lazy"></div><figcaption><span class="gk">Economy · animation</span><h3>Ethiopia and Kenya, six decades</h3><p>An animated race of two East African economies, from World Bank data.</p><span class="go">See on X →</span></figcaption></a></figure>
+ </div>
+ <div class="hint" aria-hidden="true">7 charts · swipe →</div>
+ <div class="artrow rv">
+  <div><div class="lbl"><svg data-curves="mini" data-tone="navy" viewBox="0 0 34 16" aria-hidden="true"></svg><b>Data art</b></div><h3>Where the curves come from.</h3><p>Algorithmic art we make for fun, a cousin of the curves in our logo. <a href="https://x.com/datarecode/status/1873673028498079973">See on X →</a></p></div>
+  <div class="arts">
+   <a href="https://x.com/datarecode/status/1873673028498079973"><img src="assets/gallery/generative-art-1.jpg" alt="Generative art: gold and green mesh curves folding over each other on black" loading="lazy"></a>
+   <a href="https://x.com/datarecode/status/1873673028498079973"><img src="assets/gallery/generative-art-3.jpg" alt="Generative art: looping gold ribbons forming a heart-like shape on navy" loading="lazy"></a>
+   <a href="https://x.com/datarecode/status/1873673028498079973"><img src="assets/gallery/generative-art-4.jpg" alt="Generative art: sweeping copper and white arcs on charcoal" loading="lazy"></a>
+   <a href="https://x.com/datarecode/status/1873673028498079973"><img src="assets/gallery/generative-art-2.jpg" alt="Generative art: a dense black line grid broken by an organic cellular pattern" loading="lazy"></a>
+  </div>
+ </div>
+ <p class="galnote">Sources are credited on each chart: Our World in Data, the U.S. Energy Information Administration, the World Bank and the World Factbook.</p>
+</div></section>
+```
+
+<!-- ===== 06 OPEN SOURCE ===== -->
+
+```{=html}
+<!-- 06 OPEN SOURCE -->
+<section class="sec" id="oss">
+ <svg class="cdiv top" data-curves="divider" data-tone="paper" viewBox="0 0 1440 64" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+ <div class="wrap">
+ <div class="shead rv"><div><div class="lbl"><svg data-curves="mini" viewBox="0 0 34 16" aria-hidden="true"></svg>06 / <b>Open source</b></div><h2>R tools we <em>build and share.</em></h2></div>
+  <p>Small, focused R packages from our day-to-day work. Descriptions come from each repository's README.</p></div>
+ <div class="oss">
+  <div class="pkg rv"><div class="top"><h3>zipAuditR</h3><span class="chip">R</span></div><p>Lightweight tools for auditing and comparing ZIP archives, without extracting them.</p><a href="https://github.com/abiyug/zipAuditR">View on GitHub →</a></div>
+  <div class="pkg rv" style="--d:.08s"><div class="top"><h3>typecleanR</h3><span class="chip">R</span></div><p>A tidyverse-friendly toolkit for safely coercing messy columns into consistent numeric, date, logical, and datetime formats.</p><a href="https://github.com/abiyug/typecleanR">View on GitHub →</a></div>
+  <div class="pkg rv" style="--d:.16s"><div class="top"><h3>tstodfpkg</h3><span class="chip">R</span></div><p>A lightweight R package designed to simplify the conversion of time series (ts) objects into structured data.frame objects.</p><a href="https://github.com/abiyug/tstodfpkg">View on GitHub →</a></div>
+ </div>
+ <div class="hint" aria-hidden="true">3 packages · swipe →</div>
+ <div class="utils rv">More utilities: <a href="https://github.com/abiyug/formatLargeNumbers">formatLargeNumbers ↗</a><a href="https://github.com/abiyug/fetch_google_font">fetch_google_font ↗</a><a href="https://github.com/abiyug/extract_ttc_project">extract_ttc_project ↗</a><a href="https://github.com/abiyug">github.com/abiyug ↗</a></div>
+</div></section>
+```
+
+<!-- ===== HOW WE WORK (navy band) ===== -->
+
+```{=html}
+<!-- HOW WE WORK (navy band) -->
+<section class="sec navy" id="process"><div class="wrap">
+ <div class="shead rv"><div><div class="lbl"><svg data-curves="mini" data-tone="navy" viewBox="0 0 34 16" aria-hidden="true"></svg><b>How we work</b></div><h2>Five steps from question to <em>clear decision.</em></h2></div>
+  <p>The same process behind every engagement, whether it ends in a report, a dashboard or an AI workflow.</p></div>
+ <div class="steps">
+  <div class="step rv"><div class="num">01</div><b>Define</b><span>Agree the question and what success looks like.</span></div>
+  <div class="step rv" style="--d:.1s"><div class="num">02</div><b>Collect</b><span>Gather what you need, internal and external.</span></div>
+  <div class="step rv" style="--d:.2s"><div class="num">03</div><b>Clean &amp; prepare</b><span>Make it accurate, complete and AI-ready.</span></div>
+  <div class="step rv" style="--d:.3s"><div class="num">04</div><b>Analyze &amp; model</b><span>Statistics, machine learning and AI where they fit.</span></div>
+  <div class="step rv" style="--d:.4s"><div class="num">05</div><b>Communicate</b><span>Findings, reports and tools you can act on.</span></div>
+ </div>
+</div></section>
+```
+
+<!-- ===== ABOUT ===== -->
+
+```{=html}
+<!-- ABOUT -->
+<section class="sec about" id="about">
+ <svg class="cdiv top" data-curves="divider" data-tone="paper" viewBox="0 0 1440 64" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+ <div class="wrap aboutgrid">
+  <div class="rv">
+   <div class="lbl"><svg data-curves="mini" viewBox="0 0 34 16" aria-hidden="true"></svg><b>About us</b></div>
+   <h2>Data, expertly prepared, <em>since 2016.</em></h2>
+   <p class="lead">dataRecode, LLC is an enterprise AI and data analytics company, established in 2016, with a presence in Addis Ababa and the DMV metro area (Washington, DC, Maryland and Virginia).</p>
+   <p>We believe that data, when expertly prepared, is a critical ingredient for success. Our mission is to provide high-quality, data-driven analytics that help our customers make optimal choices based on evidence.</p>
+   <p>Our work spans healthcare, finance, municipalities and private and public sector organisations. Deliverables include parametrised reports, visualization, process automation, tailored software and clear presentation of core findings.</p>
+   <p>Today our lead practice is enterprise AI and language models, deployed privately on your own systems or through cloud AI platforms, and we build AI products on the same practice: <a href="clearpath.html">ClearPath</a> and <a href="pathfinder.html">PathFinder</a>.</p>
+  </div>
+  <dl class="facts rv" style="--d:.1s">
+   <div><dt>Established</dt><dd>2016</dd></div>
+   <div><dt>Company</dt><dd>dataRecode, LLC</dd></div>
+   <div><dt>Presence</dt><dd>Addis Ababa · DMV metro area<span class="sub">Washington, DC · Maryland · Virginia</span></dd></div>
+   <div><dt>Practice</dt><dd>Enterprise AI &amp; language models<span class="sub">In house or in the cloud · data analytics</span></dd></div>
+   <div><dt>Products</dt><dd><a href="clearpath.html">ClearPath</a> · <a href="pathfinder.html">PathFinder</a></dd></div>
+   <div><dt>Principle</dt><dd>Start from your data; people keep the final decision.</dd></div>
+  </dl>
+ </div>
+</section>
+```
+
+<!-- ===== CONTACT ===== -->
+
+```{=html}
+<!-- CONTACT -->
+<section class="sec alt" id="contact"><div class="wrap contact">
+ <div class="rv">
+  <div class="lbl"><svg data-curves="mini" viewBox="0 0 34 16" aria-hidden="true"></svg><b>Contact</b></div>
+  <h2>Tell us what you're working on.</h2>
+  <p class="lead">A short note is enough. We'll reply to set up a conversation or a demo.</p>
+  <ul><li><span>01</span>Share the question, or the data you have.</li><li><span>02</span>We suggest an approach: analytics, AI, or both.</li><li><span>03</span>We set up a conversation or a demo.</li></ul>
+ </div>
+ <div class="mailcard rv" style="--d:.1s">
+  <h3>Email us</h3>
+  <dl class="contacts"><div><dt>Sales</dt><dd><a href="mailto:sales@datarecode.com">sales@datarecode.com</a></dd></div><div><dt>Technical support</dt><dd><a href="mailto:support@datarecode.com">support@datarecode.com</a></dd></div><div><dt>Information</dt><dd><a href="mailto:info@datarecode.com">info@datarecode.com</a></dd></div></dl>
+  <a class="btn gold" href="mailto:info@datarecode.com?subject=Demo%20request">Request a demo</a>
+  <div class="alts"><a href="mailto:info@datarecode.com?subject=PathFinder%20demo">PathFinder demo</a><a href="mailto:info@datarecode.com?subject=ClearPath%20demo">ClearPath demo</a><a href="mailto:info@datarecode.com?subject=Project%20enquiry">A project</a></div>
+  <small>Each link opens your email app with the subject filled in. You can also follow us on&nbsp;<a href="https://x.com/datarecode">X</a>.</small>
+ </div>
+</div></section>
+</main>
+```
+
+<!-- ===== CLOSER + FOOTER (navy) ===== -->
+
+```{=html}
+<!-- CLOSER + FOOTER (navy) -->
+<div class="closer"><div class="wrap">
+ <div class="in rv">
+  <svg class="big" data-curves="closer" data-tone="navy" viewBox="0 0 220 90" aria-hidden="true"></svg>
+  <h2><span>dataRecode:</span> data analytics and AI that turn your data into clear decisions.</h2>
+  <div class="ctas"><a class="btn gold" href="mailto:info@datarecode.com?subject=Demo%20request">Request a demo</a><a class="btn line" href="mailto:info@datarecode.com">info@datarecode.com</a></div>
+ </div>
+ <footer id="site-footer">
+  <div class="fcol"><div class="fb"><img src="assets/mark_nav_navy.svg" alt="">dataRecode<sup>™</sup></div><div class="tg">Data insights, at your fingertips.</div><p class="fsince">Data analytics and AI, since 2016.</p></div>
+  <nav class="fcol fexplore" aria-label="Footer"><b>Explore</b><a href="#top">Home</a><a href="#services">Services</a><a href="#products">Products</a><a href="clearpath.html">ClearPath</a><a href="pathfinder.html">PathFinder</a><a href="#insights">Insights</a><a href="#gallery">Gallery</a><a href="#oss">Open source</a><a href="#about">About</a></nav>
+  <div class="fcol fcontacts"><b>Contacts</b><div><span>Sales</span><a href="mailto:sales@datarecode.com">sales@datarecode.com</a></div><div><span>Technical support</span><a href="mailto:support@datarecode.com">support@datarecode.com</a></div><div><span>Information</span><a href="mailto:info@datarecode.com">info@datarecode.com</a></div></div>
+  <nav class="fcol" aria-label="Connect"><b>Follow</b><a href="https://x.com/datarecode">X · @datarecode</a><a href="https://github.com/abiyug">GitHub</a></nav>
+  <div class="copy"><span>Copyright © 2016 dataRecode.com, LLC. All rights reserved.</span><span>Data analytics + AI</span></div>
+ </footer>
+</div></div>
+```
+
+<!-- seo:begin -->
+```{=html}
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://datarecode.com/#organization",
+   "name": "dataRecode, LLC",
+   "url": "https://datarecode.com/",
+   "logo": {
+    "@type": "ImageObject",
+    "url": "https://datarecode.com/assets/favicon-512.png",
+    "width": 512,
+    "height": 512
+   },
+   "image": "https://datarecode.com/assets/og-card.png",
+   "foundingDate": "2016",
+   "email": "info@datarecode.com",
+   "description": "dataRecode, LLC is an enterprise AI and data analytics company, established in 2016, with a presence in Addis Ababa and the DMV metro area (Washington, DC, Maryland and Virginia).",
+   "areaServed": [
+    {
+     "@type": "Place",
+     "name": "Addis Ababa, Ethiopia"
+    },
+    {
+     "@type": "Place",
+     "name": "DMV metro area (Washington, DC, Maryland and Virginia)"
+    }
+   ],
+   "address": [
+    {
+     "@type": "PostalAddress",
+     "addressLocality": "Addis Ababa",
+     "addressCountry": "ET"
+    },
+    {
+     "@type": "PostalAddress",
+     "addressRegion": "VA",
+     "addressCountry": "US"
+    }
+   ],
+   "sameAs": [
+    "https://x.com/datarecode",
+    "https://github.com/abiyug"
+   ],
+   "contactPoint": [
+    {
+     "@type": "ContactPoint",
+     "contactType": "sales",
+     "email": "sales@datarecode.com"
+    },
+    {
+     "@type": "ContactPoint",
+     "contactType": "technical support",
+     "email": "support@datarecode.com"
+    },
+    {
+     "@type": "ContactPoint",
+     "contactType": "customer support",
+     "email": "info@datarecode.com"
+    }
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://datarecode.com/#website",
+   "url": "https://datarecode.com/",
+   "name": "dataRecode",
+   "description": "dataRecode, LLC builds enterprise AI and language models, private and in-house or in the cloud, with data analytics, visualisation and R. Since 2016.",
+   "inLanguage": "en",
+   "publisher": {
+    "@id": "https://datarecode.com/#organization"
+   }
+  }
+ ]
+}
+</script>
+```
+<!-- seo:end -->

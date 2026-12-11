@@ -1,0 +1,143 @@
+---
+title: "PathFinder by dataRecode | A clear path to cloud certification"
+pagetitle: "PathFinder by dataRecode | A clear path to cloud certification"
+description: "PathFinder turns a huge certification catalogue into a personal, week-by-week path, with an AI Advisor and an admin view for partners."
+canonical: "https://datarecode.com/pathfinder.html"
+ogtype: website
+article: true
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+<!--
+  pathfinder.Rmd: standalone product article (Direction A "Signal").
+  Raw HTML blocks pass through pandoc untouched. Same CSS/JS as index.Rmd;
+  all links and asset paths are relative so it works from disk and on GitHub Pages.
+-->
+
+```{=html}
+<div class="topbar" id="topbar">
+ <div class="wrap tb">
+  <a class="tbrand" href="index.html" aria-label="dataRecode home"><img src="assets/mark_nav_navy.svg" alt="">dataRecode<sup>™</sup></a>
+  <nav class="tlinks" aria-label="Main"><a href="index.html#services">Services</a><a href="index.html#products" class="cur" aria-current="page">Products</a><a href="index.html#insights">Insights</a><a href="index.html#gallery">Gallery</a><a href="index.html#oss">Open source</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+  <div class="tright"><a class="tcta" href="mailto:info@datarecode.com?subject=Demo%20request">Request a demo</a><a class="tmenu" href="#site-footer" aria-controls="tpanel" aria-expanded="false"><i aria-hidden="true"></i>Menu</a></div>
+ </div>
+ <div class="tpanel" id="tpanel"><div class="wrap"><nav aria-label="Site menu"><a href="index.html">Home</a><a href="index.html#services">Services</a><a href="index.html#products" class="cur" aria-current="page">Products</a><a href="clearpath.html">ClearPath</a><a href="pathfinder.html">PathFinder</a><a href="index.html#usecases">Use cases</a><a href="index.html#insights">Insights</a><a href="index.html#gallery">Gallery</a><a href="index.html#oss">Open source</a><a href="index.html#process">How we work</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav><a class="btn gold" href="mailto:info@datarecode.com?subject=Demo%20request">Request a demo</a></div></div>
+</div>
+<header class="ahead" id="top">
+ <div class="wrap agrid">
+  <div>
+   <div class="kicker">Product · PathFinder | by dataRecode</div>
+   <h1>A clear, <em>personal path</em> to cloud certification.</h1>
+   <p class="lede">For students and the partners who guide them. PathFinder turns a huge catalogue into a week-by-week plan, so every student knows where to start, how long it takes, and what is next.</p>
+   <div class="actas"><a class="hbtn gold" href="mailto:info@datarecode.com?subject=PathFinder%20demo">Request a demo</a><a class="hbtn line" href="index.html#products">← Back to dataRecode</a></div>
+  </div>
+  <div class="alogo"><img src="assets/img/pathfinder_logo.png" alt="PathFinder logo" width="243" height="250"></div>
+ </div>
+</header>
+<main class="apage"><div class="wrap">
+ <div class="crumb"><a href="index.html">dataRecode</a> / <a href="index.html#products">Products</a> / PathFinder</div>
+ <div class="alayout">
+ <aside class="toc" aria-label="On this page"><b>On this page</b><a href="#problem">The problem</a><a href="#how">How it works</a><a href="#practical">What makes it practical</a><a href="#for">Who it's for</a></aside>
+ <article class="article">
+<section id="problem" class="rv"><div class="eyebrow">The problem it solves</div><h2>A huge catalogue, <em>and where to start.</em></h2>
+<p class="lead">A cloud certification catalogue is huge, and students can struggle to know where to start, how long it will take, and what comes next.</p>
+<p>Partners who guide them need to see, across many learners, who is moving forward.</p></section>
+
+<section id="how" class="rv"><div class="eyebrow">How it works</div><h2>A personal path, <em>week by week.</em></h2>
+<figure class="afig"><div class="frame"><img src="assets/img/pathfinder-my-path.jpg" alt="PathFinder My Path view showing progress and hours by domain"></div><figcaption>My Path · progress and hours left, recalculated as students go</figcaption></figure>
+<ol class="flow">
+<li><div><b>A personal path</b>PathFinder turns the catalogue into a personal, week-by-week path to cloud certification. The catalogue is organised from role to phase to certification path to module, so each learner sees only the branch that matters to them.</div></li>
+<li><div><b>Progress that updates</b>Students tick off modules, and PathFinder recalculates the hours and weeks left at their pace. Each student sets their own pace in hours per week.</div></li>
+<li><div><b>A clear next step</b>The My Path view shows the next module in path order, its prerequisites, the recommended sequence, and hours by domain. Progress is saved per student ID.</div></li>
+<li><div><b>An AI Advisor</b>The Advisor plans the student's next weeks in plain language, with answers localised into up to 200 languages.</div></li>
+<li><div><b>An admin view for partners</b>Partners import an LMS export and see who is moving forward.</div></li>
+</ol></section>
+
+<section id="practical" class="rv"><div class="eyebrow">What makes it practical</div><h2>One plan, <em>one view.</em></h2>
+<p>PathFinder gives students a plan they can follow week by week and partners one view of who is moving forward, with guidance localised into up to 200 languages.</p></section>
+
+<section id="for" class="rv"><div class="eyebrow">Who it's for</div><h2>Students and the <em>partners who guide them.</em></h2>
+<p>Students preparing for cloud certification, and the training providers and partners who guide them.</p></section>
+<section class="rv" aria-label="Also from dataRecode"><div class="xlink"><div><h3>ClearPath by dataRecode</h3><p>Earlier signals, consistent decisions, full control, for risk and credit teams.</p></div><a class="btn" href="clearpath.html">Read the ClearPath overview →</a></div></section>
+ </article>
+ </div>
+</div></main>
+<div class="closer acloser"><div class="wrap">
+ <div class="in rv">
+  <svg class="big" data-curves="closer" data-tone="navy" viewBox="0 0 220 90" aria-hidden="true"></svg>
+  <p class="contactline" id="contact">Contact <a href="mailto:info@datarecode.com">info@datarecode.com</a> for a demo or more information.</p>
+  <h2><span>dataRecode:</span> data analytics and AI that turn your data into clear decisions.</h2>
+ </div>
+ <footer id="site-footer">
+  <div class="fcol"><div class="fb"><img src="assets/mark_nav_navy.svg" alt="">dataRecode<sup>™</sup></div><div class="tg">Data insights, at your fingertips.</div><p class="fsince">Data analytics and AI, since 2016.</p></div>
+  <nav class="fcol fexplore" aria-label="Footer"><b>Explore</b><a href="index.html">Home</a><a href="index.html#services">Services</a><a href="index.html#products">Products</a><a href="clearpath.html">ClearPath</a><a href="pathfinder.html">PathFinder</a><a href="index.html#insights">Insights</a><a href="index.html#gallery">Gallery</a><a href="index.html#oss">Open source</a><a href="index.html#about">About</a></nav>
+  <div class="fcol fcontacts"><b>Contacts</b><div><span>Sales</span><a href="mailto:sales@datarecode.com">sales@datarecode.com</a></div><div><span>Technical support</span><a href="mailto:support@datarecode.com">support@datarecode.com</a></div><div><span>Information</span><a href="mailto:info@datarecode.com">info@datarecode.com</a></div></div>
+  <nav class="fcol" aria-label="Connect"><b>Follow</b><a href="https://x.com/datarecode">X · @datarecode</a><a href="https://github.com/abiyug">GitHub</a></nav>
+  <div class="copy"><span>Copyright © 2016 dataRecode.com, LLC. All rights reserved.</span><span>Data analytics + AI</span></div>
+ </footer>
+</div></div>
+```
+
+<!-- seo:begin -->
+```{=html}
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": [
+    "SoftwareApplication",
+    "Product"
+   ],
+   "@id": "https://datarecode.com/pathfinder.html#product",
+   "name": "PathFinder",
+   "url": "https://datarecode.com/pathfinder.html",
+   "description": "PathFinder turns a huge certification catalogue into a personal, week-by-week path, with an AI Advisor and an admin view for partners.",
+   "image": "https://datarecode.com/assets/img/pathfinder_logo.png",
+   "applicationCategory": "EducationalApplication",
+   "audience": {
+    "@type": "Audience",
+    "audienceType": "Students preparing for cloud certification, and the training providers and partners who guide them"
+   },
+   "brand": {
+    "@type": "Brand",
+    "name": "PathFinder"
+   },
+   "publisher": {
+    "@id": "https://datarecode.com/#organization"
+   },
+   "manufacturer": {
+    "@id": "https://datarecode.com/#organization"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://datarecode.com/#organization",
+   "name": "dataRecode, LLC",
+   "url": "https://datarecode.com/"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "dataRecode",
+     "item": "https://datarecode.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "PathFinder",
+     "item": "https://datarecode.com/pathfinder.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+```
+<!-- seo:end -->

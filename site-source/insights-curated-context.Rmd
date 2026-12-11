@@ -1,0 +1,141 @@
+---
+title: "Curated, High-Quality Context for Better LLM Signals | dataRecode"
+pagetitle: "Curated, High-Quality Context for Better LLM Signals | dataRecode"
+description: "Well-organised, tagged context helps AI find the right information before it answers. How curated context boosts LLM signals, from the dataRecode lab."
+canonical: "https://datarecode.com/insights-curated-context.html"
+ogtype: article
+article: true
+datepublished: "2026-04-20"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+<!-- insights-curated-context.Rmd: on-site Insights article (written by tools/build_v9.py from tools/insights_content.py in iteration 09; outbound social-platform links to articles removed by tools/build_v10.py in iteration 10). -->
+
+```{=html}
+<div class="topbar" id="topbar">
+ <div class="wrap tb">
+  <a class="tbrand" href="index.html" aria-label="dataRecode home"><img src="assets/mark_nav_navy.svg" alt="">dataRecode<sup>™</sup></a>
+  <nav class="tlinks" aria-label="Main"><a href="index.html#services">Services</a><a href="index.html#products">Products</a><a href="index.html#insights" class="cur" aria-current="page">Insights</a><a href="index.html#gallery">Gallery</a><a href="index.html#oss">Open source</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+  <div class="tright"><a class="tcta" href="mailto:info@datarecode.com?subject=Demo%20request">Request a demo</a><a class="tmenu" href="#site-footer" aria-controls="tpanel" aria-expanded="false"><i aria-hidden="true"></i>Menu</a></div>
+ </div>
+ <div class="tpanel" id="tpanel"><div class="wrap"><nav aria-label="Site menu"><a href="index.html">Home</a><a href="index.html#services">Services</a><a href="index.html#products">Products</a><a href="clearpath.html">ClearPath</a><a href="pathfinder.html">PathFinder</a><a href="index.html#usecases">Use cases</a><a href="index.html#insights" class="cur" aria-current="page">Insights</a><a href="index.html#gallery">Gallery</a><a href="index.html#oss">Open source</a><a href="index.html#process">How we work</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav><a class="btn gold" href="mailto:info@datarecode.com?subject=Demo%20request">Request a demo</a></div></div>
+</div>
+<header class="ahead ihead" id="top">
+ <div class="wrap">
+  <div class="crumb dark"><a href="index.html">dataRecode</a> / <a href="index.html#insights">Insights</a></div>
+  <div class="kicker">Insights · Retrieval</div>
+  <h1>Boosting your LLM signals: <em>the power of curated context.</em></h1>
+  <p class="lede">The model is only as good as the knowledge you prepare for it.</p>
+  <div class="byline"><span>Abiyu Giday · dataRecode</span><span>Apr 2026</span><span>Originally published on LinkedIn</span></div>
+ </div>
+</header>
+<main class="ipage">
+ <figure class="icover wrap"><img src="assets/insights/curated-context.svg" alt="Abstract editorial illustration: a loose scatter of file shapes on the left becomes an ordered, tagged catalogue on the right, with one entry highlighted in gold."></figure>
+ <article class="ibody">
+<p class="lead">Large Language Models are incredibly powerful, but they have one fundamental limitation: they are generic by default! Without specific context from your own data, they fall back on broad knowledge and give answers that sound reasonable but often aren’t truly relevant to your situation.</p>
+<p>To make them genuinely useful, you need to feed them high quality, well structured information from your own collection. This can be done through techniques like RAG (Retrieval Augmented Generation), fine‑tuning, or other context enrichment methods. In simple terms, the model is only as good as the knowledge you prepare for it.</p>
+<h2>Rebuilding a catalogue</h2>
+<p>Recently, I brought together roughly 3,300 datasets I’ve collected and stored over the years, scattered across drives, servers, and cloud storage. The goal was to rebuild our internal catalog so we could ask natural language questions like:</p>
+<ul class="bul"><li>“Find me a good dataset for customer churn prediction.”</li><li>“Show me something with time‑based performance metrics for forecasting.”</li><li>“Give me options for student performance analysis.”</li></ul>
+<p>…and actually get relevant, high quality suggestions. To make this work, we added reliable domain and subdomain tags, generated natural language summaries, and created structured descriptions designed to help the LLM understand each dataset properly.</p>
+<h2>The real insight</h2>
+<blockquote class="pull"><p>The organizations that will pull ahead aren’t necessarily the ones with the biggest or most advanced models. They will be the ones who master the human‑in‑the‑loop approach.</p></blockquote>
+<p>That means thoughtfully designing how information is prepared, curated, and refined before it ever reaches the model. This work isn’t glamorous. It takes patience, iteration, and the willingness to manually improve the most important pieces. But it is the difference between a flashy demo and a system that actually delivers real value in the real world.</p>
+<p>Why should you care? Because when your information is properly curated and enriched, you unlock something powerful: the ability to search your entire knowledge base in natural language and get answers that are actually relevant to your work.</p>
+<h2>Three questions to ask</h2>
+<p>If you’re building AI tools for knowledge, recommendations, or decision support, ask yourself these three questions:</p>
+<ol class="num"><li>Are we investing enough in the quality of the context we provide?</li><li>Do we have a clear human‑in‑the‑loop process for the pieces that matter most?</li><li>Are we optimizing for volume, or for real usefulness?</li></ol>
+<p class="closing">In the age of AI, information craftsmanship is not an afterthought, it’s a competitive advantage.</p>
+  <aside class="origin"><span class="ol">Originally published on LinkedIn</span><p>First published by Abiyu Giday on LinkedIn (Apr 2026) and lightly edited for the web.</p></aside>
+  <div class="iback"><a class="btn" href="index.html#insights">← All insights</a><a class="btn line" href="index.html">Back to dataRecode</a></div>
+ </article>
+ <section class="imore"><div class="wrap">
+  <div class="lbl"><svg data-curves="mini" viewBox="0 0 34 16" aria-hidden="true"></svg><b>More from the lab</b></div>
+  <div class="igrid">
+  <a class="icard rv" style="--d:0.00s" href="insights-design-concepts.html"><div class="im"><img src="assets/insights/design-concepts.svg" alt="" loading="lazy"></div><div class="ib"><div class="meta"><span>Visualization</span><span>Aug 2026</span></div><h3>Design Concepts when Working with AI</h3><p>Good visual communication blends science and art, with people and AI each doing their part.</p><span class="go">Read the article <i aria-hidden="true">→</i></span></div></a>
+  <a class="icard rv" style="--d:0.06s" href="insights-metadata-matters.html"><div class="im"><img src="assets/insights/metadata-matters.svg" alt="" loading="lazy"></div><div class="ib"><div class="meta"><span>Open source · R</span><span>Mar 2026</span></div><h3>Metadata Matters: Benchmarking Methods for Archive File Audits</h3><p>Comparing ways to audit archive files shows why it pays to measure before choosing a method.</p><span class="go">Read the article <i aria-hidden="true">→</i></span></div></a>
+  <a class="icard rv" style="--d:0.12s" href="insights-credit-risk-memos.html"><div class="im"><img src="assets/insights/credit-memos.svg" alt="" loading="lazy"></div><div class="ib"><div class="meta"><span>From the archive · Finance</span><span>Jun 2026</span></div><h3>LLM Powered Automated Credit Risk Memos</h3><p>Early ClearPath work: rules score the risk, then AI drafts the memo for an officer to review.</p><span class="go">Read the article <i aria-hidden="true">→</i></span></div></a>
+  </div>
+ </div></section>
+</main>
+<div class="closer acloser"><div class="wrap">
+ <div class="in rv">
+  <svg class="big" data-curves="closer" data-tone="navy" viewBox="0 0 220 90" aria-hidden="true"></svg>
+  <p class="contactline" id="contact">Contact <a href="mailto:info@datarecode.com">info@datarecode.com</a> for a demo or more information.</p>
+  <h2><span>dataRecode:</span> data analytics and AI that turn your data into clear decisions.</h2>
+ </div>
+ <footer id="site-footer">
+  <div class="fcol"><div class="fb"><img src="assets/mark_nav_navy.svg" alt="">dataRecode<sup>™</sup></div><div class="tg">Data insights, at your fingertips.</div><p class="fsince">Data analytics and AI, since 2016.</p></div>
+  <nav class="fcol fexplore" aria-label="Footer"><b>Explore</b><a href="index.html">Home</a><a href="index.html#services">Services</a><a href="index.html#products">Products</a><a href="clearpath.html">ClearPath</a><a href="pathfinder.html">PathFinder</a><a href="index.html#insights">Insights</a><a href="index.html#gallery">Gallery</a><a href="index.html#oss">Open source</a><a href="index.html#about">About</a></nav>
+  <div class="fcol fcontacts"><b>Contacts</b><div><span>Sales</span><a href="mailto:sales@datarecode.com">sales@datarecode.com</a></div><div><span>Technical support</span><a href="mailto:support@datarecode.com">support@datarecode.com</a></div><div><span>Information</span><a href="mailto:info@datarecode.com">info@datarecode.com</a></div></div>
+  <nav class="fcol" aria-label="Connect"><b>Follow</b><a href="https://x.com/datarecode">X · @datarecode</a><a href="https://github.com/abiyug">GitHub</a></nav>
+  <div class="copy"><span>Copyright © 2016 dataRecode.com, LLC. All rights reserved.</span><span>Data analytics + AI</span></div>
+ </footer>
+</div></div>
+```
+
+<!-- seo:begin -->
+```{=html}
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://datarecode.com/insights-curated-context.html#article",
+   "headline": "Boosting Your LLM Signals: The Power of Curated, High Quality Context",
+   "description": "Well-organised, tagged context helps AI find the right information before it answers. How curated context boosts LLM signals, from the dataRecode lab.",
+   "url": "https://datarecode.com/insights-curated-context.html",
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://datarecode.com/insights-curated-context.html"
+   },
+   "image": "https://datarecode.com/assets/og-card.png",
+   "inLanguage": "en",
+   "datePublished": "2026-04-20",
+   "author": {
+    "@type": "Person",
+    "name": "Abiyu Giday"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://datarecode.com/#organization",
+    "name": "dataRecode, LLC",
+    "url": "https://datarecode.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://datarecode.com/assets/favicon-512.png"
+    }
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "dataRecode",
+     "item": "https://datarecode.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Insights",
+     "item": "https://datarecode.com/#insights"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Boosting Your LLM Signals: The Power of Curated, High Quality Context",
+     "item": "https://datarecode.com/insights-curated-context.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+```
+<!-- seo:end -->

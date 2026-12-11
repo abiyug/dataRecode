@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$if(pagetitle)$$pagetitle$$else$$title$$endif$</title>
+$if(description)$<meta name="description" content="$description$">$endif$
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="dataRecode, LLC">
+$if(canonical)$<link rel="canonical" href="$canonical$">$endif$
+<meta property="og:site_name" content="dataRecode">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="$if(ogtype)$$ogtype$$else$website$endif$">
+<meta property="og:title" content="$if(pagetitle)$$pagetitle$$else$$title$$endif$">
+$if(description)$<meta property="og:description" content="$description$">$endif$
+$if(canonical)$<meta property="og:url" content="$canonical$">$endif$
+<meta property="og:image" content="https://datarecode.com/assets/og-card.png">
+<meta property="og:image:secure_url" content="https://datarecode.com/assets/og-card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="dataRecode: data analytics and AI that turn your data into clear decisions.">
+$if(datepublished)$<meta property="article:published_time" content="$datepublished$">
+<meta property="article:author" content="Abiyu Giday">$endif$
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@datarecode">
+<meta name="twitter:title" content="$if(pagetitle)$$pagetitle$$else$$title$$endif$">
+$if(description)$<meta name="twitter:description" content="$description$">$endif$
+<meta name="twitter:image" content="https://datarecode.com/assets/og-card.png">
+<meta name="twitter:image:alt" content="dataRecode: data analytics and AI that turn your data into clear decisions.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+$for(header-includes)$
+$header-includes$
+$endfor$
+</head>
+<body>
+$for(include-before)$
+$include-before$
+$endfor$
+$body$
+<div class="floatnav" id="floatnav">$if(article)$<a href="index.html" aria-label="Back to the dataRecode home page">← Home</a>$endif$<a class="ft" href="#top" aria-label="Back to top">↑ Top</a></div>
+$if(article)$$else$<script src="js/hero.js"></script>$endif$
+<script src="js/site.js"></script>
+$for(include-after)$
+$include-after$
+$endfor$
+</body>
+</html>

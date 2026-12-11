@@ -1,0 +1,135 @@
+---
+title: "LLM-Powered Automated Credit Risk Memos | dataRecode Insights"
+pagetitle: "LLM-Powered Automated Credit Risk Memos | dataRecode Insights"
+description: "Early ClearPath work: deterministic rules score the risk and explain it, then a local AI drafts the credit risk memo for an officer to review."
+canonical: "https://datarecode.com/insights-credit-risk-memos.html"
+ogtype: article
+article: true
+datepublished: "2026-06-30"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+<!-- insights-credit-risk-memos.Rmd: on-site Insights article (written by tools/build_v9.py from tools/insights_content.py in iteration 09; outbound social-platform links to articles removed by tools/build_v10.py in iteration 10). -->
+
+```{=html}
+<div class="topbar" id="topbar">
+ <div class="wrap tb">
+  <a class="tbrand" href="index.html" aria-label="dataRecode home"><img src="assets/mark_nav_navy.svg" alt="">dataRecode<sup>™</sup></a>
+  <nav class="tlinks" aria-label="Main"><a href="index.html#services">Services</a><a href="index.html#products">Products</a><a href="index.html#insights" class="cur" aria-current="page">Insights</a><a href="index.html#gallery">Gallery</a><a href="index.html#oss">Open source</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+  <div class="tright"><a class="tcta" href="mailto:info@datarecode.com?subject=Demo%20request">Request a demo</a><a class="tmenu" href="#site-footer" aria-controls="tpanel" aria-expanded="false"><i aria-hidden="true"></i>Menu</a></div>
+ </div>
+ <div class="tpanel" id="tpanel"><div class="wrap"><nav aria-label="Site menu"><a href="index.html">Home</a><a href="index.html#services">Services</a><a href="index.html#products">Products</a><a href="clearpath.html">ClearPath</a><a href="pathfinder.html">PathFinder</a><a href="index.html#usecases">Use cases</a><a href="index.html#insights" class="cur" aria-current="page">Insights</a><a href="index.html#gallery">Gallery</a><a href="index.html#oss">Open source</a><a href="index.html#process">How we work</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav><a class="btn gold" href="mailto:info@datarecode.com?subject=Demo%20request">Request a demo</a></div></div>
+</div>
+<header class="ahead ihead" id="top">
+ <div class="wrap">
+  <div class="crumb dark"><a href="index.html">dataRecode</a> / <a href="index.html#insights">Insights</a></div>
+  <div class="kicker">Insights · From the archive · Finance</div>
+  <h1>LLM‑powered automated <em>credit risk memos.</em></h1>
+  <p class="lede">Deterministic rules + localized AI for consistent, scalable risk decisions.</p>
+  <div class="byline"><span>Abiyu Giday · dataRecode</span><span>Jun 2026</span><span>Originally published on LinkedIn</span></div>
+ </div>
+</header>
+<main class="ipage">
+ <figure class="icover wrap"><img src="assets/insights/credit-memos.svg" alt="Abstract editorial illustration: a lattice of rule nodes feeds a clean memo document, finished with a gold mark."></figure>
+ <article class="ibody">
+<p class="note">From the archive. This early prototype is where <a href="clearpath.html">ClearPath</a> started. The original post named the prototype and included projected figures; both are omitted here.</p>
+<p class="lead">At dataRecode, we build and deliver production‑grade, full‑stack AI solutions for enterprise clients across industries, including finance and more.</p>
+<p>The prototype is a complete, turnkey full‑stack solution that we have already built and tested. We have successfully run multiple reports in parallel during prototype testing and are confident in its ability to scale with enterprise infrastructure. It automates end‑to‑end credit risk memo generation, from raw application data to polished, institution‑ready outputs with binding covenants, while maintaining full data sovereignty and compliance.</p>
+<h2>The validated pipeline</h2>
+<dl class="pipe"><div><dt>Deterministic scoring layer</dt><dd>Rules engine delivers objective risk scores, flags, and categories with full explainability.</dd></div><div><dt>Secure local LLM orchestration</dt><dd>Metrics feed into a locally hosted LLM under strict constraints. No data ever leaves your environment.</dd></div><div><dt>Schema‑enforced generation</dt><dd>Output is forced to match your exact institutional templates and formatting.</dd></div><div><dt>Parallel unified delivery</dt><dd>Complete memos and covenants generated efficiently in parallel.</dd></div></dl>
+<h2>Benefits from prototype testing</h2>
+<ul class="bul"><li>Consistent, high‑precision risk detection</li><li>Automatic, policy‑aligned conditional covenants</li><li>Significant reduction in manual workload and improved output quality</li></ul>
+<p class="note">Editor’s note: that prototype grew into ClearPath: one customisable engine where your own rules set the score and the reasons, a local AI writes the memo, and your officers keep the final decision. <a href="clearpath.html">Read the ClearPath overview →</a></p>
+  <aside class="origin"><span class="ol">Originally published on LinkedIn</span><p>First published by Abiyu Giday on LinkedIn (Jun 2026) and lightly edited for the web.</p></aside>
+  <div class="iback"><a class="btn" href="index.html#insights">← All insights</a><a class="btn line" href="index.html">Back to dataRecode</a></div>
+ </article>
+ <section class="imore"><div class="wrap">
+  <div class="lbl"><svg data-curves="mini" viewBox="0 0 34 16" aria-hidden="true"></svg><b>More from the lab</b></div>
+  <div class="igrid">
+  <a class="icard rv" style="--d:0.00s" href="insights-messy-data.html"><div class="im"><img src="assets/insights/messy-data.svg" alt="" loading="lazy"></div><div class="ib"><div class="meta"><span>Data quality · AI</span><span>May 2026</span></div><h3>Messy Data = Hallucinating AI</h3><p>Many AI failures start with the data, not the model; strict, automated cleaning is the first guardrail.</p><span class="go">Read the article <i aria-hidden="true">→</i></span></div></a>
+  <a class="icard rv" style="--d:0.06s" href="insights-llm-disagreement.html"><div class="im"><img src="assets/insights/llm-disagreement.svg" alt="" loading="lazy"></div><div class="ib"><div class="meta"><span>AI orchestration</span><span>Dec 2025</span></div><h3>Why Disagreement Among LLMs Is the Real Edge</h3><p>Asking several models the same question and reviewing where they differ is where insight forms.</p><span class="go">Read the article <i aria-hidden="true">→</i></span></div></a>
+  <a class="icard rv" style="--d:0.12s" href="insights-curated-context.html"><div class="im"><img src="assets/insights/curated-context.svg" alt="" loading="lazy"></div><div class="ib"><div class="meta"><span>Retrieval</span><span>Apr 2026</span></div><h3>Boosting Your LLM Signals: The Power of Curated, High Quality Context</h3><p>Well-organised, tagged context helps AI find the right information before it answers.</p><span class="go">Read the article <i aria-hidden="true">→</i></span></div></a>
+  </div>
+ </div></section>
+</main>
+<div class="closer acloser"><div class="wrap">
+ <div class="in rv">
+  <svg class="big" data-curves="closer" data-tone="navy" viewBox="0 0 220 90" aria-hidden="true"></svg>
+  <p class="contactline" id="contact">Contact <a href="mailto:info@datarecode.com">info@datarecode.com</a> for a demo or more information.</p>
+  <h2><span>dataRecode:</span> data analytics and AI that turn your data into clear decisions.</h2>
+ </div>
+ <footer id="site-footer">
+  <div class="fcol"><div class="fb"><img src="assets/mark_nav_navy.svg" alt="">dataRecode<sup>™</sup></div><div class="tg">Data insights, at your fingertips.</div><p class="fsince">Data analytics and AI, since 2016.</p></div>
+  <nav class="fcol fexplore" aria-label="Footer"><b>Explore</b><a href="index.html">Home</a><a href="index.html#services">Services</a><a href="index.html#products">Products</a><a href="clearpath.html">ClearPath</a><a href="pathfinder.html">PathFinder</a><a href="index.html#insights">Insights</a><a href="index.html#gallery">Gallery</a><a href="index.html#oss">Open source</a><a href="index.html#about">About</a></nav>
+  <div class="fcol fcontacts"><b>Contacts</b><div><span>Sales</span><a href="mailto:sales@datarecode.com">sales@datarecode.com</a></div><div><span>Technical support</span><a href="mailto:support@datarecode.com">support@datarecode.com</a></div><div><span>Information</span><a href="mailto:info@datarecode.com">info@datarecode.com</a></div></div>
+  <nav class="fcol" aria-label="Connect"><b>Follow</b><a href="https://x.com/datarecode">X · @datarecode</a><a href="https://github.com/abiyug">GitHub</a></nav>
+  <div class="copy"><span>Copyright © 2016 dataRecode.com, LLC. All rights reserved.</span><span>Data analytics + AI</span></div>
+ </footer>
+</div></div>
+```
+
+<!-- seo:begin -->
+```{=html}
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://datarecode.com/insights-credit-risk-memos.html#article",
+   "headline": "LLM Powered Automated Credit Risk Memos",
+   "description": "Early ClearPath work: deterministic rules score the risk and explain it, then a local AI drafts the credit risk memo for an officer to review.",
+   "url": "https://datarecode.com/insights-credit-risk-memos.html",
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://datarecode.com/insights-credit-risk-memos.html"
+   },
+   "image": "https://datarecode.com/assets/og-card.png",
+   "inLanguage": "en",
+   "datePublished": "2026-06-30",
+   "author": {
+    "@type": "Person",
+    "name": "Abiyu Giday"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://datarecode.com/#organization",
+    "name": "dataRecode, LLC",
+    "url": "https://datarecode.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://datarecode.com/assets/favicon-512.png"
+    }
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "dataRecode",
+     "item": "https://datarecode.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Insights",
+     "item": "https://datarecode.com/#insights"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "LLM Powered Automated Credit Risk Memos",
+     "item": "https://datarecode.com/insights-credit-risk-memos.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+```
+<!-- seo:end -->
