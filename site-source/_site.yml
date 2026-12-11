@@ -1,0 +1,17 @@
+name: "dataRecode"
+output_dir: ".."
+# Files rmarkdown should not copy into docs/
+exclude: ["README.md", "LICENSE", "*.zip", "tools", "shots", "*.Rproj"]
+output:
+  html_document:
+    # The page shell is our own minimal template, so no Bootstrap theme,
+    # no navbar and no extra JS libraries are injected.
+    template: _layout.html
+    theme: null
+    highlight: null
+    mathjax: null
+    self_contained: false
+    lib_dir: site_libs
+    section_divs: false
+    # Keep URLs in metadata (canonical, og:url) as plain text instead of auto-linking them.
+    md_extensions: ["-autolink_bare_uris"]

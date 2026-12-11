@@ -1,0 +1,134 @@
+---
+title: "Messy Data = Hallucinating AI | dataRecode Insights"
+pagetitle: "Messy Data = Hallucinating AI | dataRecode Insights"
+description: "Many AI failures start with the data, not the model. Why strict, automated data cleaning is the first guardrail, from the dataRecode lab."
+canonical: "https://datarecode.com/insights-messy-data.html"
+ogtype: article
+article: true
+datepublished: "2026-05-25"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+<!-- insights-messy-data.Rmd: on-site Insights article (written by tools/build_v9.py from tools/insights_content.py in iteration 09; outbound social-platform links to articles removed by tools/build_v10.py in iteration 10). -->
+
+```{=html}
+<div class="topbar" id="topbar">
+ <div class="wrap tb">
+  <a class="tbrand" href="index.html" aria-label="dataRecode home"><img src="assets/mark_nav_navy.svg" alt="">dataRecode<sup>™</sup></a>
+  <nav class="tlinks" aria-label="Main"><a href="index.html#services">Services</a><a href="index.html#products">Products</a><a href="index.html#insights" class="cur" aria-current="page">Insights</a><a href="index.html#gallery">Gallery</a><a href="index.html#oss">Open source</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+  <div class="tright"><a class="tcta" href="mailto:info@datarecode.com?subject=Demo%20request">Request a demo</a><a class="tmenu" href="#site-footer" aria-controls="tpanel" aria-expanded="false"><i aria-hidden="true"></i>Menu</a></div>
+ </div>
+ <div class="tpanel" id="tpanel"><div class="wrap"><nav aria-label="Site menu"><a href="index.html">Home</a><a href="index.html#services">Services</a><a href="index.html#products">Products</a><a href="clearpath.html">ClearPath</a><a href="pathfinder.html">PathFinder</a><a href="index.html#usecases">Use cases</a><a href="index.html#insights" class="cur" aria-current="page">Insights</a><a href="index.html#gallery">Gallery</a><a href="index.html#oss">Open source</a><a href="index.html#process">How we work</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav><a class="btn gold" href="mailto:info@datarecode.com?subject=Demo%20request">Request a demo</a></div></div>
+</div>
+<header class="ahead ihead" id="top">
+ <div class="wrap">
+  <div class="crumb dark"><a href="index.html">dataRecode</a> / <a href="index.html#insights">Insights</a></div>
+  <div class="kicker">Insights · Data quality · AI</div>
+  <h1>Messy data = <em>hallucinating AI.</em></h1>
+  <p class="lede">The truth no one talks about.</p>
+  <div class="byline"><span>Abiyu Giday · dataRecode</span><span>May 2026</span><span>Originally published on LinkedIn</span></div>
+ </div>
+</header>
+<main class="ipage">
+ <figure class="icover wrap"><img src="assets/insights/messy-data.svg" alt="Abstract editorial illustration: scattered points on the left pass a gold guardrail line and settle into a clean, aligned grid on the right."></figure>
+ <article class="ibody">
+<p class="lead">We talk endlessly about AI breakthroughs, but how often do we admit that most failures start with the data? The most sophisticated models in the world are useless if they’re built on a crumbling foundation.</p>
+<blockquote class="pull"><p>As Tolstoy might have said about data: every messy dataset is messy in its own way, but high‑quality datasets are all alike, tidy, clean, consistent, and verifiable.</p></blockquote>
+<p>Feed ambiguous or poorly structured data into a system and you don’t get intelligence. You get automated chaos at scale. A misclassified date, a number treated as text, or a currency symbol hiding in a column can quietly break downstream models. This is precisely where hallucinations often begin, not from the model being “creative,” but from being forced to guess in the face of unclear inputs.</p>
+<p>The hard truth: your AI output is only as reliable as the data you feed it. That’s why at dataRecode we’ve focused on building automated, strict guardrails for data before it ever reaches an algorithm. Our open‑source R package, <a href="https://github.com/abiyug/typecleanR">typecleanR</a>, embodies this philosophy. It examines entire columns, not just the first few rows, to intelligently convert messy real‑world data into reliable numeric, date, and logical formats.</p>
+<p>We’re now expanding this into a fuller pipeline that tackles tricky edge cases: mixed integers and decimals, complex timestamps, localized currency symbols, percentage strings, categorical data, and inconsistent Yes/No variations.</p>
+<p>By treating data cleaning as foundational engineering rather than a tedious afterthought, we trade a few seconds of upfront processing for something far more valuable: predictable, reproducible, and trusted analytics.</p>
+<p class="closing">Because at the end of the day, the most impressive AI system is only as strong as the data holding it up.</p>
+  <aside class="origin"><span class="ol">Originally published on LinkedIn</span><p>First published by Abiyu Giday on LinkedIn (May 2026) and lightly edited for the web.</p></aside>
+  <div class="iback"><a class="btn" href="index.html#insights">← All insights</a><a class="btn line" href="index.html">Back to dataRecode</a></div>
+ </article>
+ <section class="imore"><div class="wrap">
+  <div class="lbl"><svg data-curves="mini" viewBox="0 0 34 16" aria-hidden="true"></svg><b>More from the lab</b></div>
+  <div class="igrid">
+  <a class="icard rv" style="--d:0.00s" href="insights-llm-disagreement.html"><div class="im"><img src="assets/insights/llm-disagreement.svg" alt="" loading="lazy"></div><div class="ib"><div class="meta"><span>AI orchestration</span><span>Dec 2025</span></div><h3>Why Disagreement Among LLMs Is the Real Edge</h3><p>Asking several models the same question and reviewing where they differ is where insight forms.</p><span class="go">Read the article <i aria-hidden="true">→</i></span></div></a>
+  <a class="icard rv" style="--d:0.06s" href="insights-curated-context.html"><div class="im"><img src="assets/insights/curated-context.svg" alt="" loading="lazy"></div><div class="ib"><div class="meta"><span>Retrieval</span><span>Apr 2026</span></div><h3>Boosting Your LLM Signals: The Power of Curated, High Quality Context</h3><p>Well-organised, tagged context helps AI find the right information before it answers.</p><span class="go">Read the article <i aria-hidden="true">→</i></span></div></a>
+  <a class="icard rv" style="--d:0.12s" href="insights-design-concepts.html"><div class="im"><img src="assets/insights/design-concepts.svg" alt="" loading="lazy"></div><div class="ib"><div class="meta"><span>Visualization</span><span>Aug 2026</span></div><h3>Design Concepts when Working with AI</h3><p>Good visual communication blends science and art, with people and AI each doing their part.</p><span class="go">Read the article <i aria-hidden="true">→</i></span></div></a>
+  </div>
+ </div></section>
+</main>
+<div class="closer acloser"><div class="wrap">
+ <div class="in rv">
+  <svg class="big" data-curves="closer" data-tone="navy" viewBox="0 0 220 90" aria-hidden="true"></svg>
+  <p class="contactline" id="contact">Contact <a href="mailto:info@datarecode.com">info@datarecode.com</a> for a demo or more information.</p>
+  <h2><span>dataRecode:</span> data analytics and AI that turn your data into clear decisions.</h2>
+ </div>
+ <footer id="site-footer">
+  <div class="fcol"><div class="fb"><img src="assets/mark_nav_navy.svg" alt="">dataRecode<sup>™</sup></div><div class="tg">Data insights, at your fingertips.</div><p class="fsince">Data analytics and AI, since 2016.</p></div>
+  <nav class="fcol fexplore" aria-label="Footer"><b>Explore</b><a href="index.html">Home</a><a href="index.html#services">Services</a><a href="index.html#products">Products</a><a href="clearpath.html">ClearPath</a><a href="pathfinder.html">PathFinder</a><a href="index.html#insights">Insights</a><a href="index.html#gallery">Gallery</a><a href="index.html#oss">Open source</a><a href="index.html#about">About</a></nav>
+  <div class="fcol fcontacts"><b>Contacts</b><div><span>Sales</span><a href="mailto:sales@datarecode.com">sales@datarecode.com</a></div><div><span>Technical support</span><a href="mailto:support@datarecode.com">support@datarecode.com</a></div><div><span>Information</span><a href="mailto:info@datarecode.com">info@datarecode.com</a></div></div>
+  <nav class="fcol" aria-label="Connect"><b>Follow</b><a href="https://x.com/datarecode">X · @datarecode</a><a href="https://github.com/abiyug">GitHub</a></nav>
+  <div class="copy"><span>Copyright © 2016 dataRecode.com, LLC. All rights reserved.</span><span>Data analytics + AI</span></div>
+ </footer>
+</div></div>
+```
+
+<!-- seo:begin -->
+```{=html}
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://datarecode.com/insights-messy-data.html#article",
+   "headline": "Messy Data = Hallucinating AI",
+   "description": "Many AI failures start with the data, not the model. Why strict, automated data cleaning is the first guardrail, from the dataRecode lab.",
+   "url": "https://datarecode.com/insights-messy-data.html",
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://datarecode.com/insights-messy-data.html"
+   },
+   "image": "https://datarecode.com/assets/og-card.png",
+   "inLanguage": "en",
+   "datePublished": "2026-05-25",
+   "author": {
+    "@type": "Person",
+    "name": "Abiyu Giday"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://datarecode.com/#organization",
+    "name": "dataRecode, LLC",
+    "url": "https://datarecode.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://datarecode.com/assets/favicon-512.png"
+    }
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "dataRecode",
+     "item": "https://datarecode.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Insights",
+     "item": "https://datarecode.com/#insights"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Messy Data = Hallucinating AI",
+     "item": "https://datarecode.com/insights-messy-data.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+```
+<!-- seo:end -->

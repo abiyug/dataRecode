@@ -1,0 +1,138 @@
+---
+title: "Metadata Matters: Benchmarking Archive File Audits | dataRecode"
+pagetitle: "Metadata Matters: Benchmarking Archive File Audits | dataRecode"
+description: "Comparing ways to audit archive files shows why it pays to measure before choosing a method. A metadata benchmarking note from the dataRecode lab."
+canonical: "https://datarecode.com/insights-metadata-matters.html"
+ogtype: article
+article: true
+datepublished: "2026-03-04"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE)
+```
+
+<!-- insights-metadata-matters.Rmd: on-site Insights article (written by tools/build_v9.py from tools/insights_content.py in iteration 09; outbound social-platform links to articles removed by tools/build_v10.py in iteration 10). -->
+
+```{=html}
+<div class="topbar" id="topbar">
+ <div class="wrap tb">
+  <a class="tbrand" href="index.html" aria-label="dataRecode home"><img src="assets/mark_nav_navy.svg" alt="">dataRecode<sup>™</sup></a>
+  <nav class="tlinks" aria-label="Main"><a href="index.html#services">Services</a><a href="index.html#products">Products</a><a href="index.html#insights" class="cur" aria-current="page">Insights</a><a href="index.html#gallery">Gallery</a><a href="index.html#oss">Open source</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+  <div class="tright"><a class="tcta" href="mailto:info@datarecode.com?subject=Demo%20request">Request a demo</a><a class="tmenu" href="#site-footer" aria-controls="tpanel" aria-expanded="false"><i aria-hidden="true"></i>Menu</a></div>
+ </div>
+ <div class="tpanel" id="tpanel"><div class="wrap"><nav aria-label="Site menu"><a href="index.html">Home</a><a href="index.html#services">Services</a><a href="index.html#products">Products</a><a href="clearpath.html">ClearPath</a><a href="pathfinder.html">PathFinder</a><a href="index.html#usecases">Use cases</a><a href="index.html#insights" class="cur" aria-current="page">Insights</a><a href="index.html#gallery">Gallery</a><a href="index.html#oss">Open source</a><a href="index.html#process">How we work</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav><a class="btn gold" href="mailto:info@datarecode.com?subject=Demo%20request">Request a demo</a></div></div>
+</div>
+<header class="ahead ihead" id="top">
+ <div class="wrap">
+  <div class="crumb dark"><a href="index.html">dataRecode</a> / <a href="index.html#insights">Insights</a></div>
+  <div class="kicker">Insights · Open source · R</div>
+  <h1>Metadata matters: <em>benchmarking archive file audits.</em></h1>
+  <p class="lede">Always measure, don’t guess.</p>
+  <div class="byline"><span>Abiyu Giday · dataRecode</span><span>Mar 2026</span><span>Originally published on LinkedIn</span></div>
+ </div>
+</header>
+<main class="ipage">
+ <figure class="icover wrap"><img src="assets/insights/metadata-matters.svg" alt="Abstract editorial illustration: a stack of archive boxes with a gold scan line reading their contents into neat lines of metadata."></figure>
+ <article class="ibody">
+<p class="lead">Zip files are everywhere in real data work. Government open data portals, NGO survey archives, client deliverables, daily backups, you name it. They’re great for bundling files, but when you’re auditing or pulling metadata from dozens (or hundreds or thousands) of them to quickly understand contents before full extraction and analysis, efficiency is everything.</p>
+<p>Metadata here is just the structured info describing the data inside. In this case, file names, sizes, timestamps: the stuff zip archives store without needing to unpack everything.</p>
+<h2>Why benchmark?</h2>
+<p>Because what looks convenient and “good enough” in code, no matter if it’s R, Python, or another stack, can turn out to be orders of magnitude slower (or faster) in practice. We, at dataRecode labs, tested this on 27 zip archives (~135.78 MB total). Sequential approaches, using base R <code>lapply</code>, tidyverse’s <code>purrr::map</code>, even <code>data.table::rbindlist</code>, completed the task in milliseconds. Meanwhile <code>furrr::future_map_dfr</code> was ~100× slower. That is due to parallelization overhead (spinning up workers, loading packages, shuttling results back).</p>
+<h2>Parallelism is not free</h2>
+<p>Parallelism sounds magical, and it is! It allows us to split work across CPU cores and watch hours shrink to minutes on big jobs. But it’s not free. Startup costs, communication, and serialization kill gains on small‑to‑medium workloads. For tiny tasks like listing zip metadata across ~27 files, the overhead dominates and parallelism hurts more than it helps.</p>
+<blockquote class="pull"><p>The real lesson for benchmarking is that it ends guesswork.</p></blockquote>
+<p>It shows side‑by‑side what actually wins, when something is “good enough,” and exactly when parallelism pays for itself (usually only when the per‑task work is heavy or the file count explodes).</p>
+<p>In our benchmark, the fast sequential group finished in milliseconds, while furrr stretched out toward a full second. Bottom line: the “best” method depends on your workload size, available cores, and whether you value convenience, raw speed, or scalability most. Always measure, don’t guess.</p>
+<p class="closing">At dataRecode, we turn messy real‑world data challenges like zip audits, inefficient pipelines, and performance surprises into fast, reliable, evidence‑based workflows.</p>
+<p class="note">Related: <a href="https://github.com/abiyug/zipAuditR">zipAuditR</a>, our open‑source R package for auditing and comparing ZIP archives without extracting them.</p>
+  <aside class="origin"><span class="ol">Originally published on LinkedIn</span><p>First published by Abiyu Giday on LinkedIn (Mar 2026) and lightly edited for the web.</p></aside>
+  <div class="iback"><a class="btn" href="index.html#insights">← All insights</a><a class="btn line" href="index.html">Back to dataRecode</a></div>
+ </article>
+ <section class="imore"><div class="wrap">
+  <div class="lbl"><svg data-curves="mini" viewBox="0 0 34 16" aria-hidden="true"></svg><b>More from the lab</b></div>
+  <div class="igrid">
+  <a class="icard rv" style="--d:0.00s" href="insights-credit-risk-memos.html"><div class="im"><img src="assets/insights/credit-memos.svg" alt="" loading="lazy"></div><div class="ib"><div class="meta"><span>From the archive · Finance</span><span>Jun 2026</span></div><h3>LLM Powered Automated Credit Risk Memos</h3><p>Early ClearPath work: rules score the risk, then AI drafts the memo for an officer to review.</p><span class="go">Read the article <i aria-hidden="true">→</i></span></div></a>
+  <a class="icard rv" style="--d:0.06s" href="insights-messy-data.html"><div class="im"><img src="assets/insights/messy-data.svg" alt="" loading="lazy"></div><div class="ib"><div class="meta"><span>Data quality · AI</span><span>May 2026</span></div><h3>Messy Data = Hallucinating AI</h3><p>Many AI failures start with the data, not the model; strict, automated cleaning is the first guardrail.</p><span class="go">Read the article <i aria-hidden="true">→</i></span></div></a>
+  <a class="icard rv" style="--d:0.12s" href="insights-llm-disagreement.html"><div class="im"><img src="assets/insights/llm-disagreement.svg" alt="" loading="lazy"></div><div class="ib"><div class="meta"><span>AI orchestration</span><span>Dec 2025</span></div><h3>Why Disagreement Among LLMs Is the Real Edge</h3><p>Asking several models the same question and reviewing where they differ is where insight forms.</p><span class="go">Read the article <i aria-hidden="true">→</i></span></div></a>
+  </div>
+ </div></section>
+</main>
+<div class="closer acloser"><div class="wrap">
+ <div class="in rv">
+  <svg class="big" data-curves="closer" data-tone="navy" viewBox="0 0 220 90" aria-hidden="true"></svg>
+  <p class="contactline" id="contact">Contact <a href="mailto:info@datarecode.com">info@datarecode.com</a> for a demo or more information.</p>
+  <h2><span>dataRecode:</span> data analytics and AI that turn your data into clear decisions.</h2>
+ </div>
+ <footer id="site-footer">
+  <div class="fcol"><div class="fb"><img src="assets/mark_nav_navy.svg" alt="">dataRecode<sup>™</sup></div><div class="tg">Data insights, at your fingertips.</div><p class="fsince">Data analytics and AI, since 2016.</p></div>
+  <nav class="fcol fexplore" aria-label="Footer"><b>Explore</b><a href="index.html">Home</a><a href="index.html#services">Services</a><a href="index.html#products">Products</a><a href="clearpath.html">ClearPath</a><a href="pathfinder.html">PathFinder</a><a href="index.html#insights">Insights</a><a href="index.html#gallery">Gallery</a><a href="index.html#oss">Open source</a><a href="index.html#about">About</a></nav>
+  <div class="fcol fcontacts"><b>Contacts</b><div><span>Sales</span><a href="mailto:sales@datarecode.com">sales@datarecode.com</a></div><div><span>Technical support</span><a href="mailto:support@datarecode.com">support@datarecode.com</a></div><div><span>Information</span><a href="mailto:info@datarecode.com">info@datarecode.com</a></div></div>
+  <nav class="fcol" aria-label="Connect"><b>Follow</b><a href="https://x.com/datarecode">X · @datarecode</a><a href="https://github.com/abiyug">GitHub</a></nav>
+  <div class="copy"><span>Copyright © 2016 dataRecode.com, LLC. All rights reserved.</span><span>Data analytics + AI</span></div>
+ </footer>
+</div></div>
+```
+
+<!-- seo:begin -->
+```{=html}
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://datarecode.com/insights-metadata-matters.html#article",
+   "headline": "Metadata Matters: Benchmarking Methods for Archive File Audits",
+   "description": "Comparing ways to audit archive files shows why it pays to measure before choosing a method. A metadata benchmarking note from the dataRecode lab.",
+   "url": "https://datarecode.com/insights-metadata-matters.html",
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://datarecode.com/insights-metadata-matters.html"
+   },
+   "image": "https://datarecode.com/assets/og-card.png",
+   "inLanguage": "en",
+   "datePublished": "2026-03-04",
+   "author": {
+    "@type": "Person",
+    "name": "Abiyu Giday"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://datarecode.com/#organization",
+    "name": "dataRecode, LLC",
+    "url": "https://datarecode.com/",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://datarecode.com/assets/favicon-512.png"
+    }
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "dataRecode",
+     "item": "https://datarecode.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Insights",
+     "item": "https://datarecode.com/#insights"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Metadata Matters: Benchmarking Methods for Archive File Audits",
+     "item": "https://datarecode.com/insights-metadata-matters.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+```
+<!-- seo:end -->
