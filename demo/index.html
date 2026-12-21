@@ -1,0 +1,1039 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FocusBranch™ Interactive Demo: Full Context vs. Matching Branch</title>
+<meta name="description" content="Pick an everyday document below to see why sending the whole file wastes tokens, cutting it into isolated chunks loses the rules that matter, and FocusBranch™ keeps only the exact matching branch intact.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="dataRecode, LLC">
+<link rel="canonical" href="https://datarecode.com/demo/">
+<meta property="og:site_name" content="dataRecode">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FocusBranch™ Interactive Demo: Full Context vs. Matching Branch">
+<meta property="og:description" content="Pick an everyday document below to see why sending the whole file wastes tokens, cutting it into isolated chunks loses the rules that matter, and FocusBranch™ keeps only the exact matching branch intact.">
+<meta property="og:url" content="https://datarecode.com/demo/">
+<meta property="og:image" content="https://datarecode.com/assets/og-card.png">
+<meta property="og:image:secure_url" content="https://datarecode.com/assets/og-card.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="dataRecode: data analytics and AI that turn your data into clear decisions.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@datarecode">
+<meta name="twitter:title" content="FocusBranch™ Interactive Demo: Full Context vs. Matching Branch">
+<meta name="twitter:description" content="Pick an everyday document below to see why sending the whole file wastes tokens, cutting it into isolated chunks loses the rules that matter, and FocusBranch™ keeps only the exact matching branch intact.">
+<meta name="twitter:image" content="https://datarecode.com/assets/og-card.png">
+<meta name="twitter:image:alt" content="dataRecode: data analytics and AI that turn your data into clear decisions.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../assets/favicon-180.png">
+<style>
+  :root {
+    --cream: #fef3e2;
+    --ink: #24272e;
+    --muted: #5c616b;
+    --stone: #f5f3ef;
+    --stone-border: #e2ddd5;
+    --right-border: #e6e1d9;
+    --terracotta: #c85a32;
+    --white: #ffffff;
+    --navy: #0b2545;
+    --warn: #8a4b12;
+    --ok: #1f6b4a;
+    --bar: #c5c0b6;
+    --focus-bar: #c85a32;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    background: #fef3e2;
+    color: var(--ink);
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    font-size: 17px;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--navy); font-weight: 600; text-underline-offset: 0.16em; }
+  a:hover { color: var(--terracotta); }
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid var(--terracotta);
+    outline-offset: 3px;
+  }
+  .wrap { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+  .topnav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 0 8px;
+  }
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--navy);
+    text-decoration: none;
+    font-weight: 700;
+  }
+  .brand img { height: 28px; width: auto; }
+  .home-link { font-size: 0.95rem; white-space: nowrap; }
+  .hero { padding: 12px 0 8px; }
+  .title-row {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex-wrap: nowrap;
+  }
+  .title-row img {
+    height: 44px;
+    width: 44px;
+    object-fit: contain;
+    flex: 0 0 auto;
+  }
+  h1 {
+    margin: 0;
+    flex: 1 1 auto;
+    min-width: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.45rem, 3.4vw, 2.15rem);
+    line-height: 1.2;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  .opener {
+    margin: 16px 0 0;
+    max-width: 52rem;
+    color: var(--ink);
+    font-size: 1.05rem;
+  }
+  section { padding: 28px 0 8px; }
+  h2 {
+    margin: 0 0 8px;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.35rem;
+    line-height: 1.25;
+  }
+  h3 { margin: 0 0 6px; font-size: 1.05rem; }
+  .caption, .meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 14px; }
+  .seg {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 0 0 16px;
+  }
+  .seg button {
+    appearance: none;
+    border: 1px solid var(--stone-border);
+    background: var(--white);
+    color: var(--ink);
+    border-radius: 999px;
+    padding: 8px 14px;
+    font: inherit;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .seg button[aria-pressed="true"] {
+    background: var(--navy);
+    border-color: var(--navy);
+    color: #fff;
+  }
+  .callout {
+    background: #fff8ee;
+    border: 1px solid #ead9c4;
+    border-radius: 14px;
+    padding: 14px 16px;
+    margin: 0 0 16px;
+  }
+  .callout.warn {
+    background: #fff4e8;
+    border-color: #e4c7a4;
+  }
+  .callout strong { display: block; margin-bottom: 4px; }
+  .compare {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    align-items: stretch;
+  }
+  .panel {
+    border-radius: 16px;
+    padding: 20px;
+    color: #24272e;
+    height: 100%;
+    min-width: 0;
+  }
+  .panel.left {
+    background: #f5f3ef;
+    border: 1px solid #e2ddd5;
+  }
+  .panel.right {
+    background: #ffffff;
+    border: 1px solid #e6e1d9;
+    border-top: 3px solid #c85a32;
+  }
+  .compare[data-mode="branch"] .panel.right {
+    box-shadow: 0 0 0 2px rgba(200, 90, 50, 0.18);
+  }
+  pre.code {
+    margin: 12px 0 0;
+    padding: 12px;
+    background: rgba(255,255,255,0.72);
+    border: 1px solid var(--stone-border);
+    border-radius: 10px;
+    overflow: auto;
+    max-height: 360px;
+    font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+    font-size: 0.78rem;
+    line-height: 1.45;
+    white-space: pre;
+    color: var(--ink);
+  }
+  .panel.left pre.code { max-height: 360px; }
+  .compare[data-mode="flat"] .panel.left pre.code { max-height: 260px; }
+  .pathline { margin: 8px 0 0; font-weight: 600; }
+  .metrics {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  .card {
+    background: rgba(255,255,255,0.55);
+    border: 1px solid var(--stone-border);
+    border-radius: 16px;
+    padding: 18px;
+    min-width: 0;
+  }
+  .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .bar-row { margin: 0 0 14px; }
+  .bar-label {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 0.9rem;
+    margin-bottom: 6px;
+  }
+  .bar-track {
+    height: 12px;
+    background: #ece7de;
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%;
+    width: 0;
+    background: var(--bar);
+    border-radius: 999px;
+  }
+  .bar-row.focus .bar-fill { background: var(--focus-bar); }
+  .bar-row.focus .bar-label { font-weight: 700; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+  }
+  th, td {
+    text-align: left;
+    padding: 8px 6px;
+    border-bottom: 1px solid var(--stone-border);
+    vertical-align: top;
+  }
+  th.num, td.num { text-align: right; font-variant-numeric: tabular-nums; }
+  td.lost { color: var(--warn); font-weight: 700; }
+  td.kept { color: var(--ok); font-weight: 700; }
+  ul.takeaways { margin: 0; padding-left: 1.2rem; }
+  ul.takeaways li { margin: 0 0 10px; }
+  .props {
+    display: grid;
+    gap: 12px;
+    margin: 0;
+  }
+  .props div {
+    display: grid;
+    grid-template-columns: 11rem 1fr;
+    gap: 8px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--stone-border);
+  }
+  .props dt { margin: 0; color: var(--muted); font-weight: 600; }
+  .props dd { margin: 0; }
+  .cta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 16px;
+    padding: 10px 16px;
+    background: var(--terracotta);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 999px;
+    font-weight: 700;
+  }
+  .cta:hover { color: #fff; filter: brightness(0.95); }
+  .closer {
+    margin: 28px 0 0;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.2rem;
+  }
+  footer {
+    margin-top: 28px;
+    padding: 20px 0 32px;
+    border-top: 1px solid var(--stone-border);
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+  footer a { font-weight: 600; }
+  @media (max-width: 820px) {
+    .compare, .metrics { grid-template-columns: 1fr; }
+    .props div { grid-template-columns: 1fr; }
+    .wrap { width: min(1120px, calc(100% - 24px)); }
+    pre.code { font-size: 0.72rem; }
+    .topnav { flex-wrap: wrap; }
+    table { font-size: 0.82rem; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="topnav" aria-label="Site">
+    <a class="brand" href="https://datarecode.com/">
+      <img src="../assets/mark_nav_navy.svg" alt="">
+      dataRecode
+    </a>
+    <a class="home-link" href="https://datarecode.com/">Back to dataRecode.com</a>
+  </nav>
+
+  <header class="hero">
+    <div class="title-row">
+      <img src="../assets/img/focusbranch_emblem.png" alt="FocusBranch™ emblem: the terracotta Y-fork mark." width="44" height="44">
+      <h1>FocusBranch™ Interactive Demo: Full Context vs. Matching Branch</h1>
+    </div>
+    <p class="opener">Pick an everyday document below to see why sending the whole file wastes tokens, cutting it into isolated chunks loses the rules that matter, and FocusBranch™ keeps only the exact matching branch intact.</p>
+  </header>
+
+  <section aria-labelledby="pick-heading">
+    <h2 id="pick-heading">Pick a document and see the difference</h2>
+    <p class="caption">The three documents are illustrative examples. Every word, node, and character count on this page is computed live from the text shown.</p>
+    <div class="seg" id="doc-tabs" role="tablist" aria-label="Example documents"></div>
+    <div class="callout" id="question-box">
+      <strong id="question-lead"></strong>
+      <span id="answer-text"></span>
+    </div>
+  </section>
+
+  <section aria-labelledby="sent-heading">
+    <h2 id="sent-heading">What gets sent to the AI</h2>
+    <div class="seg" id="mode-tabs" role="tablist" aria-label="Comparison views"></div>
+    <div class="compare" id="compare" data-mode="whole">
+      <div class="panel left" data-compare-panel="left">
+        <h3 id="left-heading">Whole Document</h3>
+        <p class="caption" id="left-caption"></p>
+        <p id="left-copy"></p>
+        <div class="callout warn" id="flat-note" hidden>
+          <strong>Where isolated chunks go wrong</strong>
+          <span id="flat-note-text"></span>
+        </div>
+        <pre class="code" id="left-code"></pre>
+      </div>
+      <div class="panel right" data-compare-panel="right">
+        <h3>FocusBranch™ (Matching Branch)</h3>
+        <p class="caption" id="right-caption"></p>
+        <p class="pathline" id="path-line"></p>
+        <pre class="code" id="right-code"></pre>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="counts-heading">
+    <h2 id="counts-heading">How much text each approach sends</h2>
+    <p class="caption" id="counts-caption"></p>
+    <div class="metrics">
+      <div class="card">
+        <h3>Words sent to the AI</h3>
+        <div id="bars"></div>
+      </div>
+      <div class="card">
+        <h3>Counts and parent-path context</h3>
+        <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Approach</th>
+              <th class="num">Nodes</th>
+              <th class="num">Words</th>
+              <th class="num">Characters</th>
+              <th>Parent path</th>
+            </tr>
+          </thead>
+          <tbody id="counts-body"></tbody>
+        </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="path-heading">
+    <h2 id="path-heading">Why keeping the parent path matters</h2>
+    <ul class="takeaways">
+      <li>Real documents reuse the same headings, such as Parental Leave, MRI, or Volume Tier 2, under different parents, so an isolated chunk can lose which group, plan, or region a rule applies to.</li>
+      <li>Sending only the matching branch, with every heading above it kept, preserves who qualifies, what is excluded, and which exceptions apply.</li>
+      <li>Sending the whole document works, but it spends tokens on unrelated sections that can distract from the one rule that answers the question.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="access-heading">
+    <h2 id="access-heading">Early access</h2>
+    <dl class="props">
+      <div><dt>Availability</dt><dd>Early access opens January 2027</dd></div>
+      <div><dt>Live walkthrough</dt><dd>Email <a href="mailto:info@datarecode.com">info@datarecode.com</a> for a live walkthrough on your own documents or knowledge base</dd></div>
+      <div><dt>Website</dt><dd><a href="https://datarecode.com/">https://datarecode.com</a></dd></div>
+      <div><dt>About dataRecode</dt><dd>dataRecode: data analytics and AI that turn your data into clear decisions.</dd></div>
+    </dl>
+    <a class="cta js-cta" id="cta-mail" href="mailto:info@datarecode.com?subject=FocusBranch%20early%20access">Email for a live walkthrough</a>
+    <p class="closer">dataRecode: data analytics and AI that turn your data into clear decisions.</p>
+  </section>
+
+  <footer>
+    <p><a href="https://datarecode.com/">https://datarecode.com</a></p>
+    <p>Copyright © 2016 dataRecode.com, LLC. All rights reserved.</p>
+  </footer>
+</div>
+<script>
+(function () {
+  "use strict";
+
+  var DOCS = [
+    {
+      id: "hr",
+      label: "HR & Company Handbook",
+      docName: "Example Company Handbook",
+      question: "Does a part-time contractor qualify for paid parental leave?",
+      answer: "No. Under Independent Contractors, contractors are not eligible for paid parental leave and follow the leave terms in their signed services agreement.",
+      path: ["root", "workforce", "employment", "ic", "ic-leave", "ic-parental"],
+      breadcrumb: "Workforce Policies > Employment Types > Independent Contractors > Leave & Benefits > Parental Leave",
+      flat: [
+        "Snippet 1: Parental Leave: 12 weeks paid parental leave after 6 months of continuous service.",
+        "Snippet 2: Parental Leave: Not eligible. Contractors follow the leave terms in their signed services agreement.",
+        "Snippet 3: Parental Leave: 6 weeks paid parental leave after 12 months of continuous service."
+      ],
+      note: "Three branches use the same Parental Leave heading. Without the parent header Full-Time W-2 Employees, the 12 weeks paid parental leave snippet looks like a general rule, which can lead to a wrong yes for a contractor.",
+      tree: {
+        id: "root",
+        label: "Example Company Handbook",
+        children: [
+          {
+            id: "workforce",
+            label: "Workforce Policies",
+            children: [
+              {
+                id: "employment",
+                label: "Employment Types",
+                children: [
+                  {
+                    id: "ft",
+                    label: "Full-Time W-2 Employees",
+                    children: [
+                      {
+                        id: "ft-leave",
+                        label: "Leave & Benefits",
+                        children: [
+                          { id: "ft-parental", label: "Parental Leave", detail: "12 weeks paid parental leave after 6 months of continuous service." },
+                          { id: "ft-pto", label: "PTO", detail: "20 days of paid time off per year, accruing monthly." },
+                          { id: "ft-holidays", label: "Holidays", detail: "11 paid company holidays per year." }
+                        ]
+                      },
+                      { id: "ft-expense", label: "Expense Policy", detail: "Pre-approved travel and equipment expenses reimbursed within 30 days." },
+                      { id: "ft-health", label: "Health Coverage", detail: "Eligible for medical, dental, and vision plans from the first day of the month after hire." }
+                    ]
+                  },
+                  {
+                    id: "pt",
+                    label: "Part-Time W-2 Employees",
+                    children: [
+                      {
+                        id: "pt-leave",
+                        label: "Leave & Benefits",
+                        children: [
+                          { id: "pt-parental", label: "Parental Leave", detail: "6 weeks paid parental leave after 12 months of continuous service." },
+                          { id: "pt-pto", label: "PTO", detail: "Prorated paid time off based on scheduled weekly hours." },
+                          { id: "pt-holidays", label: "Holidays", detail: "Paid only for company holidays that fall on a scheduled work day." }
+                        ]
+                      },
+                      { id: "pt-expense", label: "Expense Policy", detail: "Manager approval required before any expense is incurred." }
+                    ]
+                  },
+                  {
+                    id: "ic",
+                    label: "Independent Contractors",
+                    children: [
+                      {
+                        id: "ic-leave",
+                        label: "Leave & Benefits",
+                        children: [
+                          { id: "ic-parental", label: "Parental Leave", detail: "Not eligible. Contractors follow the leave terms in their signed services agreement." },
+                          { id: "ic-pto", label: "PTO", detail: "Not eligible. Contractors are paid only for invoiced work." },
+                          { id: "ic-holidays", label: "Holidays", detail: "Not eligible for paid company holidays." }
+                        ]
+                      },
+                      { id: "ic-expense", label: "Expense Policy", detail: "Expenses are reimbursed only when the services agreement allows them." }
+                    ]
+                  }
+                ]
+              },
+              {
+                id: "conduct",
+                label: "Workplace Conduct",
+                children: [
+                  { id: "conduct-remote", label: "Remote Work", detail: "Up to 2 remote days per week with manager approval." },
+                  { id: "conduct-ethics", label: "Code of Ethics", detail: "Conflicts of interest must be disclosed to People Operations." }
+                ]
+              }
+            ]
+          },
+          {
+            id: "operations",
+            label: "Operations Policies",
+            children: [
+              { id: "ops-travel", label: "Business Travel", detail: "Economy class for flights under 6 hours; receipts required for all claims." },
+              { id: "ops-security", label: "Information Security", detail: "Company devices must use multi-factor authentication." }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      id: "health",
+      label: "Healthcare & Insurance Benefits",
+      docName: "Example Health Plan Benefits Guide",
+      question: "Is an out-of-network MRI covered without prior authorization on the Silver plan?",
+      answer: "No. Under Silver Plan > Out-of-Network, an MRI is covered at 50% after deductible and requires prior authorization; claims without it are denied.",
+      path: ["root", "plans", "silver", "silver-oon", "silver-oon-img", "silver-oon-mri"],
+      breadcrumb: "Health Plans > Silver Plan > Out-of-Network > Diagnostic Imaging > MRI",
+      flat: [
+        "Snippet 1: MRI: MRI imaging covered at 80%, no prior authorization required.",
+        "Snippet 2: MRI: Covered at 70% after deductible, prior authorization required.",
+        "Snippet 3: MRI: Covered at 50% after deductible, prior authorization required; claims without it are denied."
+      ],
+      note: "Several plans and network tiers have an MRI entry. The top snippet, MRI imaging covered at 80%, no prior authorization required, belongs to Gold PPO > In-Network, but its parent headers are gone, so it can produce a wrong and costly answer for a Silver plan member going out of network.",
+      tree: {
+        id: "root",
+        label: "Example Health Plan Benefits Guide",
+        children: [
+          {
+            id: "plans",
+            label: "Health Plans",
+            children: [
+              {
+                id: "gold",
+                label: "Gold PPO",
+                children: [
+                  {
+                    id: "gold-in",
+                    label: "In-Network",
+                    children: [
+                      {
+                        id: "gold-in-img",
+                        label: "Diagnostic Imaging",
+                        children: [
+                          { id: "gold-in-xray", label: "X-Ray", detail: "Covered at 90%, no prior authorization required." },
+                          { id: "gold-in-mri", label: "MRI", detail: "MRI imaging covered at 80%, no prior authorization required." },
+                          { id: "gold-in-lab", label: "Lab Work", detail: "Covered at 90%, no prior authorization required." }
+                        ]
+                      },
+                      { id: "gold-in-rx", label: "Prescription Drugs", detail: "Generic drugs covered at 85% after a $10 copay." }
+                    ]
+                  },
+                  {
+                    id: "gold-oon",
+                    label: "Out-of-Network",
+                    children: [
+                      {
+                        id: "gold-oon-img",
+                        label: "Diagnostic Imaging",
+                        children: [
+                          { id: "gold-oon-xray", label: "X-Ray", detail: "Covered at 60% after deductible, prior authorization recommended." },
+                          { id: "gold-oon-mri", label: "MRI", detail: "Covered at 60% after deductible, prior authorization required." }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                id: "silver",
+                label: "Silver Plan",
+                children: [
+                  {
+                    id: "silver-in",
+                    label: "In-Network",
+                    children: [
+                      {
+                        id: "silver-in-img",
+                        label: "Diagnostic Imaging",
+                        children: [
+                          { id: "silver-in-xray", label: "X-Ray", detail: "Covered at 80% after deductible, no prior authorization required." },
+                          { id: "silver-in-mri", label: "MRI", detail: "Covered at 70% after deductible, prior authorization required." },
+                          { id: "silver-in-lab", label: "Lab Work", detail: "Covered at 80% after deductible, no prior authorization required." }
+                        ]
+                      },
+                      { id: "silver-in-rx", label: "Prescription Drugs", detail: "Generic drugs covered at 75% after a $15 copay." }
+                    ]
+                  },
+                  {
+                    id: "silver-oon",
+                    label: "Out-of-Network",
+                    children: [
+                      {
+                        id: "silver-oon-img",
+                        label: "Diagnostic Imaging",
+                        children: [
+                          { id: "silver-oon-xray", label: "X-Ray", detail: "Covered at 50% after deductible, no prior authorization required." },
+                          { id: "silver-oon-mri", label: "MRI", detail: "Covered at 50% after deductible, prior authorization required; claims without it are denied." },
+                          { id: "silver-oon-lab", label: "Lab Work", detail: "Covered at 50% after deductible, no prior authorization required." }
+                        ]
+                      },
+                      { id: "silver-oon-rx", label: "Prescription Drugs", detail: "Not covered out of network." }
+                    ]
+                  }
+                ]
+              },
+              {
+                id: "bronze",
+                label: "Bronze HDHP",
+                children: [
+                  {
+                    id: "bronze-in",
+                    label: "In-Network",
+                    children: [
+                      {
+                        id: "bronze-in-img",
+                        label: "Diagnostic Imaging",
+                        children: [
+                          { id: "bronze-in-mri", label: "MRI", detail: "Covered at 60% after the full deductible is met, prior authorization required." }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    id: "bronze-oon",
+                    label: "Out-of-Network",
+                    children: [
+                      {
+                        id: "bronze-oon-img",
+                        label: "Diagnostic Imaging",
+                        children: [
+                          { id: "bronze-oon-mri", label: "MRI", detail: "Not covered." }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            id: "dental",
+            label: "Dental Plans",
+            children: [
+              { id: "dental-basic", label: "Basic Dental", detail: "Two preventive cleanings per year covered at 100%." },
+              { id: "dental-plus", label: "Dental Plus", detail: "Major services covered at 50% after a 6-month waiting period." }
+            ]
+          },
+          {
+            id: "vision",
+            label: "Vision Plans",
+            children: [
+              { id: "vision-standard", label: "Standard Vision", detail: "One eye exam per year; frames allowance every 24 months." }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      id: "pricing",
+      label: "Product & Pricing Rules",
+      docName: "Example B2B Product Catalog & Pricing Rules",
+      question: "Can an EMEA customer combine a Volume Tier 2 discount with a 30-day enterprise return?",
+      answer: "No. Under EMEA regional pricing rules, Volume Tier 2 cannot be combined with promotions or return credits, and returned orders forfeit any volume discount on the remaining units.",
+      path: ["root", "pricing", "regional", "emea"],
+      breadcrumb: "Pricing & Commercial Terms > Regional Pricing Rules > EMEA",
+      flat: [
+        "Snippet 1: Volume Tier 2 (25 to 99 units): 12% list discount; may be combined with Education pricing for an additional 5%.",
+        "Snippet 2: Returns: 30-day enterprise return window for unopened orders.",
+        "Snippet 3: Volume Tier 2 (25 to 99 units): 10% list discount; distributor fulfillment required for orders above 50 units."
+      ],
+      note: "Three regions share the same Volume Tier 2 and Returns headings. Without the region header, snippets from North America suggest combining is allowed and say nothing about forfeiting the discount, which contradicts the EMEA rules.",
+      tree: {
+        id: "root",
+        label: "Example B2B Product Catalog & Pricing Rules",
+        children: [
+          {
+            id: "products",
+            label: "Products",
+            children: [
+              {
+                id: "software",
+                label: "Software",
+                children: [
+                  {
+                    id: "analytics",
+                    label: "Analytics Platform",
+                    children: [
+                      { id: "team", label: "Team Edition", detail: "Up to 25 seats, standard support, billed annually." },
+                      { id: "enterprise", label: "Enterprise Edition", detail: "Unlimited seats, dedicated support, custom data retention." }
+                    ]
+                  },
+                  {
+                    id: "integrations",
+                    label: "Integrations",
+                    children: [
+                      { id: "connectors", label: "Data Connectors", detail: "Prebuilt connectors for common databases and warehouses." }
+                    ]
+                  }
+                ]
+              },
+              {
+                id: "services",
+                label: "Services",
+                children: [
+                  { id: "onboarding", label: "Onboarding Package", detail: "Four-week guided setup with a named implementation lead." },
+                  { id: "training", label: "Training Sessions", detail: "Live remote training sold in blocks of 4 hours." }
+                ]
+              }
+            ]
+          },
+          {
+            id: "pricing",
+            label: "Pricing & Commercial Terms",
+            children: [
+              {
+                id: "regional",
+                label: "Regional Pricing Rules",
+                children: [
+                  {
+                    id: "na",
+                    label: "North America",
+                    children: [
+                      { id: "na-t2", label: "Volume Tier 2 (25 to 99 units)", detail: "12% list discount; may be combined with Education pricing for an additional 5%." },
+                      { id: "na-returns", label: "Returns", detail: "30-day enterprise return window for unopened orders." },
+                      { id: "na-gov", label: "Government Contracts", detail: "Fixed contract pricing; volume tiers and promotions do not apply." }
+                    ]
+                  },
+                  {
+                    id: "emea",
+                    label: "EMEA",
+                    children: [
+                      { id: "emea-t2", label: "Volume Tier 2 (25 to 99 units)", detail: "10% list discount; requires valid VAT registration; cannot be combined with promotions or return credits." },
+                      { id: "emea-returns", label: "Returns", detail: "30-day enterprise return window; returned orders forfeit any volume discount on the remaining units." },
+                      { id: "emea-edu", label: "Education Pricing", detail: "Flat 8% discount for accredited institutions; excludes refurbished items." }
+                    ]
+                  },
+                  {
+                    id: "apac",
+                    label: "APAC",
+                    children: [
+                      { id: "apac-t2", label: "Volume Tier 2 (25 to 99 units)", detail: "10% list discount; distributor fulfillment required for orders above 50 units." },
+                      { id: "apac-returns", label: "Returns", detail: "14-day enterprise return window." }
+                    ]
+                  }
+                ]
+              },
+              {
+                id: "billing",
+                label: "Billing Terms",
+                children: [
+                  { id: "billing-annual", label: "Annual Billing", detail: "Invoices due within 30 days of issue." },
+                  { id: "billing-monthly", label: "Monthly Billing", detail: "Charged automatically to the account on file." }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ];
+
+  var MODES = [
+    { value: "whole", label: "Whole Document" },
+    { value: "flat", label: "Flat Chunks (RAG)" },
+    { value: "branch", label: "FocusBranch™ (Matching Branch)" }
+  ];
+  var UTM_KEYS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
+  var ATTR_KEY = "focusbranch_demo_attr";
+  var docId = "hr";
+  var mode = "whole";
+
+  function serialize(node, depth) {
+    depth = depth || 0;
+    var indent = "";
+    for (var i = 0; i < depth; i++) indent += "  ";
+    var line = node.detail ? indent + "- " + node.label + ": " + node.detail : indent + "- " + node.label;
+    if (!node.children || node.children.length === 0) return line;
+    var parts = [line];
+    for (var c = 0; c < node.children.length; c++) parts.push(serialize(node.children[c], depth + 1));
+    return parts.join("\n");
+  }
+
+  function countNodes(node) {
+    if (!node.children || node.children.length === 0) return 1;
+    var total = 1;
+    for (var i = 0; i < node.children.length; i++) total += countNodes(node.children[i]);
+    return total;
+  }
+
+  function branchOf(node, path, depth) {
+    depth = depth || 0;
+    if (node.id !== path[depth]) return null;
+    if (depth === path.length - 1) return node;
+    var kids = [];
+    var children = node.children || [];
+    for (var i = 0; i < children.length; i++) {
+      var b = branchOf(children[i], path, depth + 1);
+      if (b) kids.push(b);
+    }
+    return { id: node.id, label: node.label, detail: node.detail, children: kids };
+  }
+
+  function words(text) {
+    var t = String(text || "").trim();
+    return t ? t.split(/\s+/).length : 0;
+  }
+
+  function currentDoc() {
+    for (var i = 0; i < DOCS.length; i++) if (DOCS[i].id === docId) return DOCS[i];
+    return DOCS[0];
+  }
+
+  function metricsFor(doc) {
+    var wholeText = serialize(doc.tree);
+    var branch = branchOf(doc.tree, doc.path);
+    var branchText = branch ? serialize(branch) : "";
+    var flatText = doc.flat.join("\n\n");
+    var whole = { nodes: countNodes(doc.tree), words: words(wholeText), chars: wholeText.length };
+    var flat = { nodes: doc.flat.length, words: words(flatText), chars: flatText.length };
+    var fb = { nodes: branch ? countNodes(branch) : 0, words: words(branchText), chars: branchText.length };
+    var bars = [
+      { label: "Whole Document", value: whole.words, display: whole.words + " words", meta: whole.nodes + " nodes" },
+      { label: "Flat Chunks (RAG)", value: flat.words, display: flat.words + " words", meta: flat.nodes + " isolated snippets" },
+      { label: "FocusBranch™ (Matching Branch)", value: fb.words, display: fb.words + " words", meta: fb.nodes + " nodes, full path kept", focus: true }
+    ].sort(function (a, b) { return b.value - a.value; });
+    return { wholeText: wholeText, branchText: branchText, flatText: flatText, whole: whole, flat: flat, fb: fb, bars: bars };
+  }
+
+  function readStore() {
+    try {
+      var raw = sessionStorage.getItem(ATTR_KEY);
+      return raw ? JSON.parse(raw) : {};
+    } catch (e) {
+      return {};
+    }
+  }
+
+  function writeStore(data) {
+    try { sessionStorage.setItem(ATTR_KEY, JSON.stringify(data)); } catch (e) {}
+  }
+
+  function captureAttribution() {
+    var stored = readStore();
+    var params = new URLSearchParams(window.location.search);
+    var changed = false;
+    for (var i = 0; i < UTM_KEYS.length; i++) {
+      var key = UTM_KEYS[i];
+      var value = params.get(key);
+      if (value) {
+        stored[key] = value;
+        changed = true;
+      }
+    }
+    if (document.referrer) {
+      stored.referrer = document.referrer;
+      changed = true;
+    }
+    if (changed) writeStore(stored);
+    return stored;
+  }
+
+  function hasUtm(attr) {
+    for (var i = 0; i < UTM_KEYS.length; i++) {
+      if (attr[UTM_KEYS[i]]) return true;
+    }
+    return false;
+  }
+
+  function attributionTag(attr) {
+    var parts = [];
+    for (var i = 0; i < UTM_KEYS.length; i++) {
+      var key = UTM_KEYS[i];
+      if (attr[key]) parts.push(key + "=" + attr[key]);
+    }
+    if (attr.referrer) parts.push("referrer=" + attr.referrer);
+    return parts.join(" | ");
+  }
+
+  function updateMailto(attr) {
+    var link = document.getElementById("cta-mail");
+    if (!link) return;
+    var subject = "FocusBranch early access";
+    var body = "Hello, I would like a live walkthrough of FocusBranch on our documents.";
+    if (hasUtm(attr)) {
+      var tag = attributionTag(attr);
+      subject += " [" + tag + "]";
+      body += "\n\nAttribution: " + tag;
+    }
+    link.href = "mailto:info@datarecode.com?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+  }
+
+  function track(name, props) {
+    props = props || {};
+    try {
+      if (typeof window.gtag === "function") window.gtag("event", name, props);
+    } catch (e) {}
+    try {
+      if (window.goatcounter && typeof window.goatcounter.count === "function") {
+        window.goatcounter.count({ path: name, title: name, event: true });
+      }
+    } catch (e) {}
+  }
+
+  function setPressed(container, value) {
+    var buttons = container.querySelectorAll("button");
+    for (var i = 0; i < buttons.length; i++) {
+      buttons[i].setAttribute("aria-pressed", buttons[i].getAttribute("data-value") === value ? "true" : "false");
+    }
+  }
+
+  function renderTabs() {
+    var docTabs = document.getElementById("doc-tabs");
+    var modeTabs = document.getElementById("mode-tabs");
+    docTabs.innerHTML = "";
+    modeTabs.innerHTML = "";
+    DOCS.forEach(function (doc) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.setAttribute("data-value", doc.id);
+      btn.setAttribute("aria-pressed", doc.id === docId ? "true" : "false");
+      btn.textContent = doc.label;
+      btn.addEventListener("click", function () {
+        docId = doc.id;
+        track("demo_doc_tab", { doc_id: doc.id, view_mode: mode });
+        render();
+      });
+      docTabs.appendChild(btn);
+    });
+    MODES.forEach(function (item) {
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.setAttribute("data-value", item.value);
+      btn.setAttribute("aria-pressed", item.value === mode ? "true" : "false");
+      btn.textContent = item.label;
+      btn.addEventListener("click", function () {
+        mode = item.value;
+        track("demo_view_mode", { doc_id: docId, view_mode: mode });
+        render();
+      });
+      modeTabs.appendChild(btn);
+    });
+  }
+
+  function renderBars(bars) {
+    var root = document.getElementById("bars");
+    root.innerHTML = "";
+    var max = 1;
+    for (var i = 0; i < bars.length; i++) if (bars[i].value > max) max = bars[i].value;
+    bars.forEach(function (bar) {
+      var row = document.createElement("div");
+      row.className = "bar-row" + (bar.focus ? " focus" : "");
+      var label = document.createElement("div");
+      label.className = "bar-label";
+      var left = document.createElement("span");
+      left.textContent = bar.label;
+      var right = document.createElement("span");
+      right.textContent = bar.display + " · " + bar.meta;
+      label.appendChild(left);
+      label.appendChild(right);
+      var trackEl = document.createElement("div");
+      trackEl.className = "bar-track";
+      var fill = document.createElement("div");
+      fill.className = "bar-fill";
+      fill.style.width = Math.max(4, Math.round((bar.value / max) * 100)) + "%";
+      trackEl.appendChild(fill);
+      row.appendChild(label);
+      row.appendChild(trackEl);
+      root.appendChild(row);
+    });
+  }
+
+  function addCountRow(tbody, name, stats, pathText, pathClass) {
+    var tr = document.createElement("tr");
+    var cells = [name, String(stats.nodes), String(stats.words), String(stats.chars), pathText];
+    for (var i = 0; i < cells.length; i++) {
+      var td = document.createElement("td");
+      td.textContent = cells[i];
+      if (i >= 1 && i <= 3) td.className = "num";
+      if (i === 4 && pathClass) td.className = pathClass;
+      tr.appendChild(td);
+    }
+    tbody.appendChild(tr);
+  }
+
+  function render() {
+    var doc = currentDoc();
+    var m = metricsFor(doc);
+    setPressed(document.getElementById("doc-tabs"), docId);
+    setPressed(document.getElementById("mode-tabs"), mode);
+    document.getElementById("question-lead").textContent = "Question: " + doc.question;
+    document.getElementById("answer-text").textContent = "Correct answer from the document: " + doc.answer;
+    document.getElementById("compare").setAttribute("data-mode", mode);
+
+    var leftHeading = document.getElementById("left-heading");
+    var leftCaption = document.getElementById("left-caption");
+    var leftCopy = document.getElementById("left-copy");
+    var leftCode = document.getElementById("left-code");
+    var flatNote = document.getElementById("flat-note");
+    if (mode === "flat") {
+      leftHeading.textContent = "Flat Chunks (RAG)";
+      leftCaption.textContent = m.flat.nodes + " isolated snippets, " + m.flat.words + " words, " + m.flat.chars + " characters";
+      leftCopy.textContent = "";
+      leftCopy.hidden = true;
+      flatNote.hidden = false;
+      document.getElementById("flat-note-text").textContent = doc.note;
+      leftCode.textContent = m.flatText;
+    } else {
+      leftHeading.textContent = "Whole Document";
+      leftCaption.textContent = m.whole.nodes + " nodes, " + m.whole.words + " words, " + m.whole.chars + " characters";
+      leftCopy.hidden = false;
+      leftCopy.textContent = "The AI reads every section of " + doc.docName + ", including unrelated branches, even though only one branch answers the question.";
+      flatNote.hidden = true;
+      leftCode.textContent = m.wholeText;
+    }
+
+    document.getElementById("right-caption").textContent = m.fb.nodes + " nodes, " + m.fb.words + " words, " + m.fb.chars + " characters";
+    document.getElementById("path-line").textContent = "Full path kept: " + doc.breadcrumb;
+    document.getElementById("right-code").textContent = m.branchText;
+    document.getElementById("counts-caption").textContent = "Computed live from " + doc.docName;
+    renderBars(m.bars);
+
+    var tbody = document.getElementById("counts-body");
+    tbody.innerHTML = "";
+    addCountRow(tbody, "Whole Document", m.whole, "Included, with unrelated sections");
+    addCountRow(tbody, "Flat Chunks (RAG)", m.flat, "Lost", "lost");
+    addCountRow(tbody, "FocusBranch™ (Matching Branch)", m.fb, "Kept in full", "kept");
+  }
+
+  var attr = captureAttribution();
+  updateMailto(attr);
+  renderTabs();
+  render();
+
+  var cta = document.getElementById("cta-mail");
+  if (cta) {
+    cta.addEventListener("click", function () {
+      track("demo_cta_click", { doc_id: docId, view_mode: mode, has_utm: hasUtm(readStore()) });
+    });
+  }
+})();
+</script>
+</body>
+</html>
