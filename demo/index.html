@@ -62,23 +62,41 @@
     outline-offset: 3px;
   }
   .wrap { width: min(1120px, calc(100% - 32px)); margin: 0 auto; }
+  .topbar {
+    position: sticky;
+    top: 0;
+    z-index: 60;
+    background: rgba(11, 37, 69, 0.94);
+    -webkit-backdrop-filter: saturate(150%) blur(12px);
+    backdrop-filter: saturate(150%) blur(12px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+    color: #fff;
+  }
   .topnav {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 12px;
-    padding: 16px 0 8px;
+    min-height: 68px;
+    padding: 12px 0;
   }
   .brand {
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    color: var(--navy);
+    color: #fff;
     text-decoration: none;
     font-weight: 700;
   }
+  .brand:hover { color: #fff; }
   .brand img { height: 28px; width: auto; }
-  .home-link { font-size: 0.95rem; white-space: nowrap; }
+  .home-link {
+    font-size: 0.95rem;
+    white-space: nowrap;
+    color: #BFCBE0;
+    text-decoration: none;
+  }
+  .home-link:hover { color: #fff; }
   .hero { padding: 12px 0 8px; }
   .title-row {
     display: flex;
@@ -290,21 +308,24 @@
     .props div { grid-template-columns: 1fr; }
     .wrap { width: min(1120px, calc(100% - 24px)); }
     pre.code { font-size: 0.72rem; }
-    .topnav { flex-wrap: wrap; }
+    .topnav { flex-wrap: wrap; min-height: 60px; }
     table { font-size: 0.82rem; }
   }
 </style>
 </head>
 <body>
+<div class="topbar">
+  <div class="wrap">
+    <nav class="topnav" aria-label="Site">
+      <a class="brand" href="https://datarecode.com/">
+        <img src="../assets/mark_nav_navy.svg" alt="">
+        dataRecode
+      </a>
+      <a class="home-link" href="https://datarecode.com/">Back to dataRecode.com</a>
+    </nav>
+  </div>
+</div>
 <div class="wrap">
-  <nav class="topnav" aria-label="Site">
-    <a class="brand" href="https://datarecode.com/">
-      <img src="../assets/mark_nav_navy.svg" alt="">
-      dataRecode
-    </a>
-    <a class="home-link" href="https://datarecode.com/">Back to dataRecode.com</a>
-  </nav>
-
   <header class="hero">
     <div class="title-row">
       <img src="../assets/img/focusbranch_emblem.png" alt="FocusBranch™ emblem: the terracotta Y-fork mark." width="44" height="44">
