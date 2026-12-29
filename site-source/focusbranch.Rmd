@@ -52,6 +52,7 @@ knitr::opts_chunk$set(echo = FALSE)
      <path class="fbmark-branch" d="M243 16 H280 L153 150 V210 L129 252 L128 228 V140 Z"></path>
     </svg>
    </div>
+   <span class="fbline" aria-hidden="true"><i class="fbline-drop"></i><svg class="fbline-elbow" viewBox="0 0 16 16"><path d="M1.75 0 V6.2 A8.05 8.05 0 0 0 9.8 14.25 H16" fill="none" stroke="#c2410c" stroke-width="3.5"></path></svg><i class="fbline-run"></i><i class="fbline-hair"></i><i class="fbline-dot"></i></span>
    <p class="fbtagline">MORE COMPLETE ANSWERS. FEWER TOKENS.</p>
   </div>
  </div>
