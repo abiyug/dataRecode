@@ -577,3 +577,68 @@ footer a:hover{color:#fff}
 .sv.key svg.kart2{display:block;width:100%;max-width:360px;height:auto;margin:auto auto 0;opacity:.9}
 .sv.key svg.kart2+.modes{margin-top:22px}
 @media (max-width:1180px){.sv.key svg.kart2{display:none}}
+
+/* FocusBranch flagship product page */
+.fbhero .lede{max-width:640px}
+.fbhero .agrid{grid-template-columns:1.2fr .9fr;gap:36px}
+.fbtrust{margin-top:14px;font-size:15px;color:#C9D3E6}
+.fbpage .ticks{margin-top:18px}
+.fbpage .ticks li:before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:#c2410c;margin-top:8px}
+.fblockup{justify-self:end;display:flex;flex-direction:column;align-items:center;width:min(100%,480px)}
+.alogo.fblogo{justify-self:center;position:relative;width:380px;height:380px;max-width:380px;aspect-ratio:1;background:none;border-radius:0;padding:0;box-shadow:none;outline:none;display:flex;align-items:center;justify-content:center}
+.fbtagline{margin:16px 0 0;padding-left:.3em;max-width:100%;font-family:Inter,system-ui,sans-serif;font-weight:300;font-size:12px;line-height:1.45;letter-spacing:.3em;text-transform:uppercase;text-align:center;color:#f0e2c4;white-space:nowrap}
+.alogo.fblogo:before{content:"";position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle,rgba(194,65,12,.42) 0%,rgba(255,206,56,.18) 36%,rgba(11,37,69,0) 70%);pointer-events:none;z-index:0}
+.fbmark{position:relative;z-index:1;display:block;width:380px;height:380px}
+.fbmark-outline{fill:none;stroke:#fef3e2;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.fbmark-branch{fill:#c24411}
+@media (prefers-reduced-motion:no-preference){
+ .fbmark-outline{stroke-dasharray:1;stroke-dashoffset:1;animation:fbdraw 1.05s ease forwards}
+ .fbmark-branch{opacity:0;animation:fbbranch .7s ease .28s forwards}
+}
+@keyframes fbdraw{to{stroke-dashoffset:0}}
+@keyframes fbbranch{to{opacity:1}}
+@media (max-width:1100px){
+ .alogo.fblogo,.fbmark{width:340px;height:340px;max-width:340px}
+ .fbtagline{font-size:11px;margin-top:14px}
+}
+.fbpage .article{max-width:820px}
+.fbpage .article section{padding:0 0 64px}
+.fbpage .article h2{margin-bottom:18px}
+.fbvideo{margin:12px auto 8px;max-width:min(520px,100%)}
+.fbvideo .frame{background:#fff;aspect-ratio:1/1}
+.fbvideo video{display:block;width:100%;height:auto;aspect-ratio:1/1;background:#fff;vertical-align:top}
+.fbvideo figcaption{text-align:center}
+.fbcosts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:22px 0 24px}
+.fbcosts>div{background:#fff;border:1px solid var(--line);border-top:3px solid var(--copper);border-radius:14px;padding:22px 22px 18px}
+.fbcosts h3{font-size:22px;margin-bottom:8px}
+.fbcosts p{font-size:16px;margin:0;color:var(--muted)}
+.fbresults{display:grid;gap:16px;margin:24px 0 22px}
+.fbstat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px 24px 20px}
+.fbstat h3{font-size:22px;margin-bottom:6px}
+.fbstatlead{font-family:Fraunces,Georgia,serif;font-size:28px;line-height:1.2;color:var(--ink);margin:0 0 16px}
+.fbstatlead b{font-weight:600;color:var(--navy)}
+.fbpair{display:grid;gap:8px}
+.fbrow{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-size:14.5px}
+.fbname{font-weight:600;color:var(--ink)}
+.fbval{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--muted);text-align:right}
+.fbtrack{height:12px;background:var(--paper2);border-radius:999px;overflow:hidden;margin:0 0 8px}
+.fbtrack i{display:block;height:100%;border-radius:999px}
+.fbtrack i.fb{background:var(--navy)}
+.fbtrack i.base{background:#8A8175}
+.fbcta{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 18px}
+.fbpage .note a{color:var(--copper);text-decoration:none;border-bottom:1px solid rgba(200,105,43,.35)}
+@media (max-width:900px){
+ .fbpage .article section{padding:0 0 48px}
+ .fbcosts{grid-template-columns:1fr}
+ .fbstat{padding:18px 16px 16px}
+ .fbstatlead{font-size:24px}
+ .fbrow{flex-wrap:wrap}
+ .fbhero .agrid{grid-template-columns:1fr;gap:18px}
+ .fblockup{justify-self:center;width:min(100%,420px);margin:4px auto 8px}
+ .alogo.fblogo{display:flex;justify-self:center;width:240px;height:240px;max-width:240px;margin:0}
+ .fbmark{width:240px;height:240px}
+ .fbtagline{font-size:11px;margin-top:12px}
+}
+@media (max-width:420px){
+ .fbtagline{font-size:9.5px}
+}

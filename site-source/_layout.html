@@ -15,20 +15,34 @@ $if(canonical)$<link rel="canonical" href="$canonical$">$endif$
 <meta property="og:title" content="$if(pagetitle)$$pagetitle$$else$$title$$endif$">
 $if(description)$<meta property="og:description" content="$description$">$endif$
 $if(canonical)$<meta property="og:url" content="$canonical$">$endif$
+$if(ogimage)$
+<meta property="og:image" content="$ogimage$">
+<meta property="og:image:secure_url" content="$ogimage$">
+<meta property="og:image:type" content="image/png">
+$if(ogimagewidth)$<meta property="og:image:width" content="$ogimagewidth$">$endif$
+$if(ogimageheight)$<meta property="og:image:height" content="$ogimageheight$">$endif$
+<meta property="og:image:alt" content="$if(ogimagealt)$$ogimagealt$$else$dataRecode: data analytics and AI that turn your data into clear decisions.$endif$">
+$else$
 <meta property="og:image" content="https://datarecode.com/assets/og-card.png">
 <meta property="og:image:secure_url" content="https://datarecode.com/assets/og-card.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="dataRecode: data analytics and AI that turn your data into clear decisions.">
+$endif$
 $if(datepublished)$<meta property="article:published_time" content="$datepublished$">
 <meta property="article:author" content="Abiyu Giday">$endif$
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@datarecode">
 <meta name="twitter:title" content="$if(pagetitle)$$pagetitle$$else$$title$$endif$">
 $if(description)$<meta name="twitter:description" content="$description$">$endif$
+$if(ogimage)$
+<meta name="twitter:image" content="$ogimage$">
+<meta name="twitter:image:alt" content="$if(ogimagealt)$$ogimagealt$$else$dataRecode: data analytics and AI that turn your data into clear decisions.$endif$">
+$else$
 <meta name="twitter:image" content="https://datarecode.com/assets/og-card.png">
 <meta name="twitter:image:alt" content="dataRecode: data analytics and AI that turn your data into clear decisions.">
+$endif$
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/favicon-180.png">
