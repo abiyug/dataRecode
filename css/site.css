@@ -584,7 +584,9 @@ footer a:hover{color:#fff}
 .fbtrust{margin-top:14px;font-size:15px;color:#C9D3E6}
 .fbpage .ticks{margin-top:18px}
 .fbpage .ticks li:before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:#c2410c;margin-top:8px}
-.alogo.fblogo{justify-self:end;position:relative;width:380px;height:380px;max-width:380px;aspect-ratio:1;background:none;border-radius:0;padding:0;box-shadow:none;outline:none;display:flex;align-items:center;justify-content:center}
+.fblockup{justify-self:end;display:flex;flex-direction:column;align-items:center;width:min(100%,480px)}
+.alogo.fblogo{justify-self:center;position:relative;width:380px;height:380px;max-width:380px;aspect-ratio:1;background:none;border-radius:0;padding:0;box-shadow:none;outline:none;display:flex;align-items:center;justify-content:center}
+.fbtagline{margin:16px 0 0;padding-left:.3em;max-width:100%;font-family:Inter,system-ui,sans-serif;font-weight:300;font-size:12px;line-height:1.45;letter-spacing:.3em;text-transform:uppercase;text-align:center;color:#f0e2c4;white-space:nowrap}
 .alogo.fblogo:before{content:"";position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle,rgba(194,65,12,.42) 0%,rgba(255,206,56,.18) 36%,rgba(11,37,69,0) 70%);pointer-events:none;z-index:0}
 .fbmark{position:relative;z-index:1;display:block;width:380px;height:380px}
 .fbmark-outline{fill:none;stroke:#fef3e2;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
@@ -597,6 +599,7 @@ footer a:hover{color:#fff}
 @keyframes fbbranch{to{opacity:1}}
 @media (max-width:1100px){
  .alogo.fblogo,.fbmark{width:340px;height:340px;max-width:340px}
+ .fbtagline{font-size:11px;margin-top:14px}
 }
 .fbpage .article{max-width:820px}
 .fbpage .article section{padding:0 0 64px}
@@ -631,6 +634,11 @@ footer a:hover{color:#fff}
  .fbstatlead{font-size:24px}
  .fbrow{flex-wrap:wrap}
  .fbhero .agrid{grid-template-columns:1fr;gap:18px}
- .alogo.fblogo{display:flex;justify-self:center;width:240px;height:240px;max-width:240px;margin:4px auto 8px}
+ .fblockup{justify-self:center;width:min(100%,420px);margin:4px auto 8px}
+ .alogo.fblogo{display:flex;justify-self:center;width:240px;height:240px;max-width:240px;margin:0}
  .fbmark{width:240px;height:240px}
+ .fbtagline{font-size:11px;margin-top:12px}
+}
+@media (max-width:420px){
+ .fbtagline{font-size:9.5px}
 }
