@@ -2,47 +2,57 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://datarecode.com/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://datarecode.com/focusbranch.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://datarecode.com/demo/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://datarecode.com/clearpath.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://datarecode.com/pathfinder.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://datarecode.com/insights-messy-data.html</loc>
-    <lastmod>2026-05-25</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://datarecode.com/insights-llm-disagreement.html</loc>
-    <lastmod>2025-12-16</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://datarecode.com/insights-curated-context.html</loc>
-    <lastmod>2026-04-20</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://datarecode.com/insights-design-concepts.html</loc>
-    <lastmod>2026-08-25</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://datarecode.com/insights-metadata-matters.html</loc>
-    <lastmod>2026-03-04</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://datarecode.com/insights-credit-risk-memos.html</loc>
-    <lastmod>2026-06-30</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>

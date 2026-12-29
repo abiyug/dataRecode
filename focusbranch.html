@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FocusBranch by dataRecode | More complete answers, fewer tokens</title>
+<meta name="description" content="FocusBranch sends an LLM only the branch of a knowledge base that matches a question, with the full category path intact, within a token budget. More complete answers, fewer tokens on every call.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="dataRecode, LLC">
+<link rel="canonical" href="https://datarecode.com/focusbranch.html">
+<meta property="og:site_name" content="dataRecode">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FocusBranch by dataRecode | More complete answers, fewer tokens">
+<meta property="og:description" content="FocusBranch sends an LLM only the branch of a knowledge base that matches a question, with the full category path intact, within a token budget. More complete answers, fewer tokens on every call.">
+<meta property="og:url" content="https://datarecode.com/focusbranch.html">
+<meta property="og:image" content="https://datarecode.com/assets/img/thumbnail_v1.5.png">
+<meta property="og:image:secure_url" content="https://datarecode.com/assets/img/thumbnail_v1.5.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1080">
+<meta property="og:image:alt" content="FocusBranch year-end video thumbnail: more complete answers, fewer tokens on every call.">
+
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@datarecode">
+<meta name="twitter:title" content="FocusBranch by dataRecode | More complete answers, fewer tokens">
+<meta name="twitter:description" content="FocusBranch sends an LLM only the branch of a knowledge base that matches a question, with the full category path intact, within a token budget. More complete answers, fewer tokens on every call.">
+<meta name="twitter:image" content="https://datarecode.com/assets/img/thumbnail_v1.5.png">
+<meta name="twitter:image:alt" content="FocusBranch year-end video thumbnail: more complete answers, fewer tokens on every call.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/favicon-180.png">
+<link rel="preload" href="assets/img/thumbnail_v1.5.png" as="image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<script src="site_libs/header-attrs-2.32/header-attrs.js"></script>
+</head>
+<body>
+<!--
+  focusbranch.Rmd: standalone product article for FocusBranch, the flagship product.
+  Raw HTML blocks pass through pandoc untouched. Same CSS/JS as index.Rmd;
+  all links and asset paths are relative so it works from disk and on GitHub Pages.
+-->
+<div class="topbar" id="topbar">
+ <div class="wrap tb">
+  <a class="tbrand" href="index.html" aria-label="dataRecode home"><img src="assets/mark_nav_navy.svg" alt="">dataRecode<sup>™</sup></a>
+  <nav class="tlinks" aria-label="Main"><a href="index.html#services">Services</a><a href="index.html#products" class="cur" aria-current="page">Products</a><a href="index.html#insights">Insights</a><a href="index.html#gallery">Gallery</a><a href="index.html#oss">Open source</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav>
+  <div class="tright"><a class="tcta" href="mailto:info@datarecode.com?subject=Demo%20request">Request a demo</a><a class="tmenu" href="#site-footer" aria-controls="tpanel" aria-expanded="false"><i aria-hidden="true"></i>Menu</a></div>
+ </div>
+ <div class="tpanel" id="tpanel"><div class="wrap"><nav aria-label="Site menu"><a href="index.html">Home</a><a href="index.html#services">Services</a><a href="index.html#products" class="cur" aria-current="page">Products</a><a href="focusbranch.html">FocusBranch</a><a href="clearpath.html">ClearPath</a><a href="pathfinder.html">PathFinder</a><a href="index.html#usecases">Use cases</a><a href="index.html#insights">Insights</a><a href="index.html#gallery">Gallery</a><a href="index.html#oss">Open source</a><a href="index.html#process">How we work</a><a href="index.html#about">About</a><a href="index.html#contact">Contact</a></nav><a class="btn gold" href="mailto:info@datarecode.com?subject=Demo%20request">Request a demo</a></div></div>
+</div>
+<header class="ahead fbhero" id="top">
+ <div class="wrap agrid">
+  <div>
+   <div class="kicker">Product · FocusBranch™ by dataRecode</div>
+   <h1>FocusBranch™</h1>
+   <p class="lede">FocusBranch sends an LLM only the branch of a knowledge base that matches a question, with the full category path intact, within a token budget. More complete answers, fewer tokens on every call.</p>
+   <p class="fbtrust">Built by dataRecode Labs. It can run on a local AI model.</p>
+   <div class="actas"><a class="hbtn gold" href="/demo/?utm_source=website&amp;utm_medium=focusbranch_page&amp;utm_campaign=focusbranch_demo">Try the interactive demo</a><a class="hbtn line" href="mailto:info@datarecode.com?subject=FocusBranch%20early%20access%20%5Butm_source%3Dwebsite%20%7C%20utm_medium%3Dfocusbranch_page%20%7C%20utm_campaign%3Dfocusbranch_demo%5D">Ask for early access</a></div>
+  </div>
+  <div class="alogo fblogo"><img src="assets/img/focusbranch_emblem.png" alt="FocusBranch emblem: a terracotta Y-fork mark" width="286" height="286"></div>
+ </div>
+</header>
+<main class="apage fbpage"><div class="wrap">
+ <div class="crumb"><a href="index.html">dataRecode</a> / <a href="index.html#products">Products</a> / FocusBranch</div>
+ <div class="alayout">
+ <aside class="toc" aria-label="On this page"><b>On this page</b><a href="#video">Year-end video</a><a href="#problem">The problem</a><a href="#results">Early test results</a><a href="#for">Who it's for</a><a href="#started">Try it</a></aside>
+ <article class="article">
+<section id="video" class="rv"><div class="eyebrow">Year-end video</div><h2>Same question. <em>Two prompts.</em></h2>
+<p class="lead">A 45-second note on sending a whole knowledge base, then sending only the matching branch.</p>
+<figure class="afig fbvideo"><div class="frame"><video controls playsinline preload="metadata" poster="assets/img/thumbnail_v1.5.png" width="1080" height="1080" aria-label="FocusBranch year-end video: same question, whole knowledge base versus the matching branch"><source src="assets/video/yearend_video_v1.5.mp4" type="video/mp4">Your browser does not support the video tag. <a href="assets/video/yearend_video_v1.5.mp4">Download the year-end video</a>.</video></div><figcaption>45 seconds · captions on screen · FocusBranch year-end video</figcaption></figure>
+</section>
+
+<section id="problem" class="rv"><div class="eyebrow">The problem</div><h2>Whole knowledge bases waste tokens. <em>Flat chunks lose the path.</em></h2>
+<p class="lead">A knowledge base is data with categories and subcategories. The answer sits on a branch, and the full category path above it tells the LLM where that answer belongs.</p>
+<div class="fbcosts">
+<div><h3>The whole knowledge base</h3><p>Sending the whole knowledge base spends tokens on sections that do not answer the question.</p></div>
+<div><h3>Flat chunks</h3><p>Flat chunks can lose the parent heading or rule above the answer, so the passage arrives without its full category path.</p></div>
+</div>
+<p>FocusBranch™ sends only the matching branch, with the full category path intact, within a token budget.</p></section>
+
+<section id="results" class="rv"><div class="eyebrow">Early test results</div><h2>Early test: FocusBranch <em>vs flat chunks.</em></h2>
+<p class="lead">These figures are from an early test. The comparison is FocusBranch vs a flat chunks baseline.</p>
+<div class="fbresults">
+<article class="fbstat">
+ <h3>Complete category paths kept</h3>
+ <p class="fbstatlead"><b>79%</b> vs <b>57%</b></p>
+ <div class="fbpair">
+  <div class="fbrow"><span class="fbname">FocusBranch</span><span class="fbval">79% · 160/203</span></div>
+  <div class="fbtrack" role="img" aria-label="Early test: FocusBranch kept 79 percent of complete category paths, 160 of 203"><i class="fb" style="width:79%"></i></div>
+  <div class="fbrow"><span class="fbname">flat chunks</span><span class="fbval">57% · 116/203</span></div>
+  <div class="fbtrack" role="img" aria-label="Early test: flat chunks kept 57 percent of complete category paths, 116 of 203"><i class="base" style="width:57%"></i></div>
+ </div>
+</article>
+<article class="fbstat">
+ <h3>Mean prompt tokens</h3>
+ <p class="fbstatlead"><b>12.6%</b> fewer tokens</p>
+ <div class="fbpair">
+  <div class="fbrow"><span class="fbname">FocusBranch</span><span class="fbval">473 mean prompt tokens</span></div>
+  <div class="fbtrack" role="img" aria-label="Early test: FocusBranch used 473 mean prompt tokens"><i class="fb" style="width:87.4%"></i></div>
+  <div class="fbrow"><span class="fbname">flat chunks</span><span class="fbval">541 mean prompt tokens</span></div>
+  <div class="fbtrack" role="img" aria-label="Early test: flat chunks used 541 mean prompt tokens"><i class="base" style="width:100%"></i></div>
+ </div>
+</article>
+<article class="fbstat">
+ <h3>Right answers</h3>
+ <p class="fbstatlead">Same right answers</p>
+ <div class="fbpair">
+  <div class="fbrow"><span class="fbname">FocusBranch</span><span class="fbval">28/35</span></div>
+  <div class="fbtrack" role="img" aria-label="Early test: FocusBranch gave 28 right answers out of 35"><i class="fb" style="width:80%"></i></div>
+  <div class="fbrow"><span class="fbname">flat chunks</span><span class="fbval">27/35</span></div>
+  <div class="fbtrack" role="img" aria-label="Early test: flat chunks gave 27 right answers out of 35"><i class="base" style="width:77.1%"></i></div>
+ </div>
+</article>
+</div>
+<p class="note">Early test only. Complete category paths kept: 79% vs 57% (160/203 vs 116/203). Tokens: 12.6% fewer (473 vs 541 mean prompt tokens). Right answers: 28/35 vs 27/35.</p>
+</section>
+
+<section id="for" class="rv"><div class="eyebrow">Who it's for</div><h2>Knowledge bases with <em>categories and subcategories.</em></h2>
+<p>FocusBranch™ is for teams putting a knowledge base into LLM prompts, including:</p>
+<ul class="ticks">
+<li>E-commerce product data</li>
+<li>Banking and insurance product and policy manuals</li>
+<li>Field service and parts lists</li>
+<li>Healthcare coding</li>
+<li>Government and legal document hierarchies</li>
+<li>IT help-desk knowledge bases</li>
+<li>HR handbooks</li>
+</ul></section>
+
+<section id="started" class="rv"><div class="eyebrow">Try it</div><h2>See the matching branch, <em>or ask for early access.</em></h2>
+<p class="lead">Open the live demo, or write to dataRecode, LLC for early access in January 2027.</p>
+<div class="fbcta">
+ <a class="btn gold" href="/demo/?utm_source=website&amp;utm_medium=focusbranch_page&amp;utm_campaign=focusbranch_demo">Try the interactive demo</a>
+ <a class="btn" href="mailto:info@datarecode.com?subject=FocusBranch%20early%20access%20%5Butm_source%3Dwebsite%20%7C%20utm_medium%3Dfocusbranch_page%20%7C%20utm_campaign%3Dfocusbranch_demo%5D">Ask for early access</a>
+</div>
+<p class="note">Early access opens in January 2027. Email <a href="mailto:info@datarecode.com">info@datarecode.com</a>.</p>
+</section>
+<section class="rv" aria-label="Also from dataRecode"><div class="xlink"><div><h3>ClearPath by dataRecode</h3><p>Earlier signals, consistent decisions, full control, for risk and credit teams.</p></div><a class="btn" href="clearpath.html">Read the ClearPath overview →</a></div></section>
+ </article>
+ </div>
+</div></main>
+<div class="closer acloser"><div class="wrap">
+ <div class="in rv">
+  <svg class="big" data-curves="closer" data-tone="navy" viewBox="0 0 220 90" aria-hidden="true"></svg>
+  <p class="contactline" id="contact">Contact <a href="mailto:info@datarecode.com">info@datarecode.com</a> for a demo or more information.</p>
+  <h2><span>dataRecode:</span> data analytics and AI that turn your data into clear decisions.</h2>
+ </div>
+ <footer id="site-footer">
+  <div class="fcol"><div class="fb"><img src="assets/mark_nav_navy.svg" alt="">dataRecode<sup>™</sup></div><div class="tg">Data insights, at your fingertips.</div><p class="fsince">Data analytics and AI, since 2016.</p></div>
+  <nav class="fcol fexplore" aria-label="Footer"><b>Explore</b><a href="index.html">Home</a><a href="index.html#services">Services</a><a href="index.html#products">Products</a><a href="focusbranch.html">FocusBranch</a><a href="clearpath.html">ClearPath</a><a href="pathfinder.html">PathFinder</a><a href="index.html#insights">Insights</a><a href="index.html#gallery">Gallery</a><a href="index.html#oss">Open source</a><a href="index.html#about">About</a></nav>
+  <div class="fcol fcontacts"><b>Contacts</b><div><span>Sales</span><a href="mailto:sales@datarecode.com">sales@datarecode.com</a></div><div><span>Technical support</span><a href="mailto:support@datarecode.com">support@datarecode.com</a></div><div><span>Information</span><a href="mailto:info@datarecode.com">info@datarecode.com</a></div></div>
+  <nav class="fcol" aria-label="Connect"><b>Follow</b><a href="https://x.com/datarecode">X · @datarecode</a><a href="https://github.com/abiyug">GitHub</a></nav>
+  <div class="copy"><span>Copyright © 2016 dataRecode.com, LLC. All rights reserved.</span><span>Data analytics + AI</span></div>
+ </footer>
+</div></div>
+<!-- seo:begin -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": [
+    "SoftwareApplication",
+    "Product"
+   ],
+   "@id": "https://datarecode.com/focusbranch.html#product",
+   "name": "FocusBranch",
+   "url": "https://datarecode.com/focusbranch.html",
+   "description": "FocusBranch sends an LLM only the branch of a knowledge base that matches a question, with the full category path intact, within a token budget. More complete answers, fewer tokens on every call.",
+   "image": "https://datarecode.com/assets/img/focusbranch_emblem.png",
+   "applicationCategory": "BusinessApplication",
+   "audience": {
+    "@type": "Audience",
+    "audienceType": "Teams with e-commerce product data, banking and insurance manuals, field service and parts lists, healthcare coding, government and legal document hierarchies, IT help-desk knowledge bases, and HR handbooks"
+   },
+   "brand": {
+    "@type": "Brand",
+    "name": "FocusBranch"
+   },
+   "publisher": {
+    "@id": "https://datarecode.com/#organization"
+   },
+   "manufacturer": {
+    "@id": "https://datarecode.com/#organization"
+   }
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://datarecode.com/#organization",
+   "name": "dataRecode, LLC",
+   "url": "https://datarecode.com/"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "dataRecode",
+     "item": "https://datarecode.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "FocusBranch",
+     "item": "https://datarecode.com/focusbranch.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- seo:end -->
+<div class="floatnav" id="floatnav"><a href="index.html" aria-label="Back to the dataRecode home page">← Home</a><a class="ft" href="#top" aria-label="Back to top">↑ Top</a></div>
+
+<script src="js/site.js"></script>
+</body>
+</html>
