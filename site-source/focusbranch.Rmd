@@ -42,7 +42,14 @@ knitr::opts_chunk$set(echo = FALSE)
    <p class="fbtrust">Built by dataRecode Labs. It can run on a local AI model.</p>
    <div class="actas"><a class="hbtn gold" href="/demo/?utm_source=website&amp;utm_medium=focusbranch_page&amp;utm_campaign=focusbranch_demo">Try the interactive demo</a><a class="hbtn line" href="mailto:info@datarecode.com?subject=FocusBranch%20early%20access%20%5Butm_source%3Dwebsite%20%7C%20utm_medium%3Dfocusbranch_page%20%7C%20utm_campaign%3Dfocusbranch_demo%5D">Ask for early access</a></div>
   </div>
-  <div class="alogo fblogo"><img src="assets/img/focusbranch_emblem.png" alt="FocusBranch emblem: a terracotta Y-fork mark" width="286" height="286"></div>
+  <div class="alogo fblogo">
+   <svg class="fbmark" viewBox="0 0 286 286" width="380" height="380" role="img" aria-label="FocusBranch emblem: a Y-fork mark with a cream outline and a terracotta branch">
+    <path class="fbmark-outline" pathLength="1" d="M5 16.5 H43"></path>
+    <path class="fbmark-outline" pathLength="1" d="M6.5 18 L106 150 L106 192 L32 274"></path>
+    <path class="fbmark-outline" pathLength="1" d="M44 18 L141 124"></path>
+    <path class="fbmark-branch" d="M243 16 H280 L153 150 V210 L129 252 L128 228 V140 Z"></path>
+   </svg>
+  </div>
  </div>
 </header>
 <main class="apage fbpage"><div class="wrap">
