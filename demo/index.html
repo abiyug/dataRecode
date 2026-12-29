@@ -90,6 +90,13 @@
   }
   .brand:hover { color: #fff; }
   .brand img { height: 28px; width: auto; }
+  .top-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 18px;
+    flex-wrap: wrap;
+  }
   .home-link {
     font-size: 0.95rem;
     white-space: nowrap;
@@ -97,6 +104,10 @@
     text-decoration: none;
   }
   .home-link:hover { color: #fff; }
+  .overview-note {
+    margin: 14px 0 0;
+    font-size: 0.98rem;
+  }
   .hero { padding: 12px 0 8px; }
   .title-row {
     display: flex;
@@ -309,6 +320,8 @@
     .wrap { width: min(1120px, calc(100% - 24px)); }
     pre.code { font-size: 0.72rem; }
     .topnav { flex-wrap: wrap; min-height: 60px; }
+    .top-links { width: 100%; justify-content: flex-start; gap: 16px; }
+    .home-link { font-size: 0.9rem; }
     table { font-size: 0.82rem; }
   }
 </style>
@@ -321,7 +334,10 @@
         <img src="../assets/mark_nav_navy.svg" alt="">
         dataRecode
       </a>
-      <a class="home-link" href="https://datarecode.com/">Back to dataRecode.com</a>
+      <div class="top-links">
+        <a class="home-link" href="https://datarecode.com/focusbranch.html">About FocusBranch</a>
+        <a class="home-link" href="https://datarecode.com/">Back to dataRecode.com</a>
+      </div>
     </nav>
   </div>
 </div>
@@ -413,6 +429,7 @@
       <div><dt>About dataRecode</dt><dd>dataRecode: data analytics and AI that turn your data into clear decisions.</dd></div>
     </dl>
     <a class="cta js-cta" id="cta-mail" href="mailto:info@datarecode.com?subject=FocusBranch%20early%20access">Email for a live walkthrough</a>
+    <p class="overview-note"><a href="https://datarecode.com/focusbranch.html">Read the FocusBranch overview</a></p>
     <p class="closer">dataRecode: data analytics and AI that turn your data into clear decisions.</p>
   </section>
 
